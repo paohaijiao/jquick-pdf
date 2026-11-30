@@ -5,6 +5,7 @@
 
     <artifactId>jquick-pdf-font</artifactId>
     <packaging>jar</packaging>
+    <name>jquick-pdf-font</name>
     <parent>
         <groupId>io.github.paohaijiao</groupId>
         <artifactId>jquick-pdf</artifactId>
@@ -47,7 +48,7 @@
     </dependencies>
 
 
-    <name>jquick-pdf</name>
+
     <description>
         jquick-pdf is a pure-Java PDF toolkit for generating, rendering and exporting PDF documents
         from an HTML/CSS-like template syntax, built on Apache PDFBox 3 instead of the legacy iText 7.

@@ -147,6 +147,9 @@
                     <flattenMode>oss</flattenMode>
                     <updatePomFile>true</updatePomFile>
                     <flattenedPomFilename>.flattened-pom.xml</flattenedPomFilename>
+                    <pomElements>
+                        <dependencyManagement>resolve</dependencyManagement>
+                    </pomElements>
                 </configuration>
                 <executions>
                     <execution>
