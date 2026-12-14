@@ -24,11 +24,9 @@ import java.util.Arrays;
 import java.util.List;
 
 /**
- * packageName PACKAGE_NAME
+ * 组合图渲染示例。
  *
  * @author Martin
- * @version 1.0.0
- * @since 2025/11/16
  */
 public class CombolTest {
     @Test
