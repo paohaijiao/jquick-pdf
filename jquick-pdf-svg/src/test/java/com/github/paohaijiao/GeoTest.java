@@ -23,11 +23,9 @@ import java.io.FileReader;
 import java.io.IOException;
 
 /**
- * packageName PACKAGE_NAME
+ * 地图渲染示例。
  *
  * @author Martin
- * @version 1.0.0
- * @since 2025/11/16
  */
 public class GeoTest {
     /**
