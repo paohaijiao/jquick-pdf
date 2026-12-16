@@ -26,11 +26,9 @@ import java.util.Arrays;
 import java.util.List;
 
 /**
- * packageName com.github.paohaijiao
+ * 雷达图渲染示例。
  *
  * @author Martin
- * @version 1.0.0
- * @since 2026/4/19
  */
 public class JTwoRadarChart {
     @Test
