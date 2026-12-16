@@ -21,15 +21,9 @@ import java.awt.Color;
 import java.io.IOException;
 
 /**
- * 单据 156（系列）· i18n 序号 192 —— 德语版全球经营年报摘要
- *
- * <p>模板：i18n/global_bank_report_de.xml
- * 输出：D://test//i18n//global_bank_report_de.pdf</p>
- *
- * <p>副产物：脚本渲染示例 {@code i18n/german.xml} → {@code D://test//i18n//german.pdf}。</p>
+ * 德语版全球经营年报摘要。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class I18n192GermanTest {
 

@@ -18,13 +18,9 @@ package com.github.paohaijiao.biz.i18n;
 import java.awt.Color;
 
 /**
- * 单据 156（系列）· 单个语种的语言包（元数据 + KPI + 三张图表文案与配色）。
- *
- * <p>每个 i18n Demo 类（序号 185-209）持有一份自己的语言包实例，互不掺杂外语：
- * 语种 {@code xx} 的报告就只用 {@code xx} 的语言与字形。</p>
+ * 单个语种的语言包：元数据、KPI 与图表文案配色。
  *
  * @author Martin
- * @version 1.0.0
  */
 class I18nLanguagePack {
 

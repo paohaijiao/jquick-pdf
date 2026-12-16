@@ -21,15 +21,9 @@ import java.awt.Color;
 import java.io.IOException;
 
 /**
- * 单据 156（系列）· i18n 序号 194 —— 印尼语版全球经营年报摘要
- *
- * <p>模板：i18n/global_bank_report_id.xml
- * 输出：D://test//i18n//global_bank_report_id.pdf</p>
- *
- * <p>副产物：脚本渲染示例 {@code i18n/indonesian.xml} → {@code D://test//i18n//indonesian.pdf}。</p>
+ * 印尼语版全球经营年报摘要。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class I18n194IndonesianTest {
 

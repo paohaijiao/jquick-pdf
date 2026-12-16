@@ -41,13 +41,9 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * 单据 156（系列）· i18n Demo 公共支撑：字体注册、三张 ECharts 图表渲染、PDF 落盘。
- *
- * <p>本类只放「25 个语种 Demo 共用」的机械代码，业务文案一律留在各自的 Demo 类里，
- * 每个 Demo 类（序号 185-209）只描述自己那一份语言包。</p>
+ * i18n 多语种 Demo 公共支撑：字体注册、图表渲染与 PDF 落盘。
  *
  * @author Martin
- * @version 1.0.0
  */
 final class I18nDemoSupport {
 

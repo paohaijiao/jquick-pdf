@@ -21,15 +21,9 @@ import java.awt.Color;
 import java.io.IOException;
 
 /**
- * 单据 156（系列）· i18n 序号 204 —— 他加禄语版全球经营年报摘要
- *
- * <p>模板：i18n/global_bank_report_tl.xml
- * 输出：D://test//i18n//global_bank_report_tl.pdf</p>
- *
- * <p>副产物：脚本渲染示例 {@code i18n/tagalog.xml} → {@code D://test//i18n//tagalog.pdf}。</p>
+ * 他加禄语版全球经营年报摘要。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class I18n204TagalogTest {
 
