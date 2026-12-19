@@ -33,17 +33,9 @@ import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertTrue;
 
 /**
- * packageName com.github.paohaijiao.provider
+ * SVG 编码与输出测试。
  *
  * @author Martin
- * @version 1.0.0
- * @classname JChartSvgEncodingTest
- * @date 2026/11/8
- * @description Guards the output encoding of the generated documents.
- * <p>
- * The SVG declaration states UTF-8 and the file is written as UTF-8, so a browser or an XML
- * parser never has to guess. Breaking either half makes a document that contains Chinese text
- * fail with "Encoding error" on open, which is what this test protects against.
  */
 public class JChartSvgEncodingTest {
 

@@ -35,11 +35,9 @@ import java.io.IOException;
 import java.util.Arrays;
 
 /**
- * packageName com.github.paohaijiao.ele
+ * 甘特图渲染示例。
  *
  * @author Martin
- * @version 1.0.0
- * @since 2025/11/4
  */
 public class JGanttTest {
 

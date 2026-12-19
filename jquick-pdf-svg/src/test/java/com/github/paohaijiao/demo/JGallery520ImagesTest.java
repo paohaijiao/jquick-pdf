@@ -29,15 +29,9 @@ import java.awt.Color;
 import java.io.IOException;
 
 /**
- * packageName com.github.paohaijiao.demo
+ * 5.2.0 图库预览批量生成测试。
  *
  * @author Martin
- * @version 1.0.0
- * @classname JGallery520ImagesTest
- * @date 2026/11/8
- * @description Generates the five gallery previews added in 5.2.0: polar, progress, sankey,
- * theme river and radial tree. Every file lands in D:/test/gallery520 and is copied into the
- * repository images/ folder afterwards.
  */
 public class JGallery520ImagesTest {
 

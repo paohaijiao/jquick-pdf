@@ -29,14 +29,9 @@ import org.junit.Assert;
 import org.junit.Test;
 
 /**
- * packageName com.github.paohaijiao
+ * 图表渲染器 SPI 迁移与扩展测试。
  *
  * @author Martin
- * @version 1.0.0
- * @className JChartSpiTest
- * @date 2026/11/5
- * @description Coverage for the renderer SPI migration: legacy calls, prototype instances,
- * custom extensions and the unsupported type path.
  */
 public class JChartSpiTest {
 

@@ -24,14 +24,9 @@ import org.junit.Assert;
 import org.junit.Test;
 
 /**
- * packageName com.github.paohaijiao
+ * 图表 SPI 插件扩展与别名解析测试。
  *
  * @author Martin
- * @version 1.0.0
- * @className JChartSpiPluginTest
- * @date 2026/11/5
- * @description Coverage for the string type keys: a plugin renderer that is not declared in
- * the chart type enum, its aliases, the unknown type path and the untouched enum API.
  */
 public class JChartSpiPluginTest {
 
