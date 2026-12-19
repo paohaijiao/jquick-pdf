@@ -33,11 +33,9 @@ import java.io.*;
 import java.nio.charset.StandardCharsets;
 
 /**
- * packageName com.github.paohaijiao.ele
+ * 地图渲染示例。
  *
  * @author Martin
- * @version 1.0.0
- * @since 2025/11/4
  */
 public class JGeoTest {
 

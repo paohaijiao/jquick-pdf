@@ -23,11 +23,9 @@ import java.io.IOException;
 import java.util.Arrays;
 
 /**
- * packageName com.github.paohaijiao
+ * 横向条形图渲染示例。
  *
  * @author Martin
- * @version 1.0.0
- * @since 2026/4/19
  */
 public class JHorizontalBarChart {
     @Test
