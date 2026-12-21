@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 123：资产入库单（finance 领域第 24 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/finance/123_asset_warehouse_receipt.xml} 中。</p>
- *
- * <p>资产入库单：入库部门与资产类别、供应商与关联采购订单、</p>
- * <p>逐条资产编号与存放位置、入库金额合计与三方签字栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/123_asset_warehouse_receipt.pdf}。</p>
+ * 资产入库单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz123AssetWarehouseReceipt {
 

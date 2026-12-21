@@ -33,22 +33,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 场景 99：监理日志 PDF（封面 + 4 个连续记录日，一日一页 + 施工明细表 + 监理单位章 + 总监签字）。
- *
- * <p>本类不定义任何实体类，全部业务数据通过 {@link JQuickPdfFactory#bindAll(Map)}
- * 以 key-value 形式注入；版式全部落在模板文件
- * {@code report/biz/99_supervision_log.xml} 中。</p>
- *
- * <p>版式说明：封面为工程信息表 + 说明 + 监理单位章 / 总监签字；
- * 每个记录日一块，包含天气表、施工明细表（6 行 × 6 列，逐格占位）、材料进场、
- * 检查问题（3 条）与三人签字栏，日与日之间用 {@code <areaBreak></areaBreak>} 分页。</p>
- *
- * <p>产物目录约定：PDF 输出 {@code D:/test/pdf/}，印章 / 签名图片输出 {@code D:/test/image/}。
- * 注意：当前渲染引擎的 {@code <image>} 标签 {@code src} 只支持字面量路径、不解析
- * {@code ${var}}，因此模板中直接写死图片绝对路径，由本类在渲染前先生成图片。</p>
+ * 监理日志 PDF 场景。
  *
  * @author Martin
- * @version 2.0.0
  */
 public class JQuickBiz99SupervisionLog {
 

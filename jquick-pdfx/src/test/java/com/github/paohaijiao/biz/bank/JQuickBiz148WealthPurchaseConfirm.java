@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 148：理财产品购买确认单 / 赎回回执（bank 领域第 9 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/bank/148_wealth_purchase_confirm.xml} 中。</p>
- *
- * <p>理财购买确认单 / 赎回回执：产品名称与风险等级、业绩比较基准、</p>
- * <p>申购赎回交易明细（金额、份额、单位净值）与风险提示、销售机构签章栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/148_wealth_purchase_confirm.pdf}。</p>
+ * 理财产品购买确认单 / 赎回回执 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz148WealthPurchaseConfirm {
 

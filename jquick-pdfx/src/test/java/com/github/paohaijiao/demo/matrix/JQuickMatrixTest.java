@@ -33,11 +33,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * packageName com.github.paohaijiao.ele
+ * 矩阵图渲染示例。
  *
  * @author Martin
- * @version 1.0.0
- * @since 2025/11/4
  */
 public class JQuickMatrixTest {
 

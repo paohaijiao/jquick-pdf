@@ -31,16 +31,9 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * 场景 98：授权委托书 PDF（多页正文 + 骑缝章 + 委托人与受托人双签字盖章）。
- *
- * <p>本类不定义任何实体类，全部数据通过 {@link JQuickPdfFactory#bindAll(Map)}
- * 以 key-value 形式注入；版式全部落在模板文件
- * {@code report/biz/98_authorization_letter.xml} 中（委托事项 5 条、正文条款 5 条逐条占位）。</p>
- *
- * <p>产物目录约定：PDF 输出 {@code D:/test/pdf/}，印章 / 签名 / 骑缝章图片输出 {@code D:/test/image/}。</p>
+ * 授权委托书 PDF 场景。
  *
  * @author Martin
- * @version 2.0.0
  */
 public class JQuickBiz98AuthorizationLetter {
 

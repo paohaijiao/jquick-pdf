@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 152：反洗钱交易筛查清单 / 可疑交易报告单（bank 领域第 13 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/bank/152_aml_screening_list.xml} 中。</p>
- *
- * <p>反洗钱交易筛查清单 / 可疑交易报告单：筛查批次与规则集、筛查范围，</p>
- * <p>逐笔可疑交易（行为特征、金额、命中规则、处置）、合计与合规负责人签章栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/152_aml_screening_list.pdf}。</p>
+ * 反洗钱交易筛查清单 / 可疑交易报告单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz152AmlScreeningList {
 

@@ -30,16 +30,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 场景 96：资产评估摘要报告 PDF（封面 + 正文多页 + 评估机构公章 + 注册评估师签章）。
- *
- * <p>本类不定义任何实体类，全部数据通过 {@link JQuickPdfFactory#bindAll(Map)}
- * 以 key-value 形式注入；版式全部落在模板文件
- * {@code report/biz/96_asset_appraisal.xml} 中（资产分类汇总 9 行逐格占位）。</p>
- *
- * <p>产物目录约定：PDF 输出 {@code D:/test/pdf/}，印章 / 签名图片输出 {@code D:/test/image/}。</p>
+ * 资产评估摘要报告 PDF 场景。
  *
  * @author Martin
- * @version 2.0.0
  */
 public class JQuickBiz96AssetAppraisal {
 

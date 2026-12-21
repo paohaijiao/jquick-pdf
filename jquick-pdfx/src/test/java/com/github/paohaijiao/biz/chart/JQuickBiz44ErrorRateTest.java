@@ -31,20 +31,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * 业务场景 Demo 44：错误率监控仪表盘（系统运维 / 接口 SLA）
- *
- * <p>业务场景：核心业务系统对接口可用性进行 SLA 监控，仪表盘分值表示近 30 天接口健康度
- * 评分（0~100，由可用率与错误率综合折算），用于服务等级考核与故障复盘，主色采用深紫 #4A148C。</p>
- * <p>实际图表类型：{@link JChartType#Guage} 仪表盘（用于展示 SLA 健康度评分）。</p>
- *
- * <p>模板：{@code report/biz/44_error_rate.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\44_error_rate.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 400pt（宽 × 高）的方形比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，因此宽度被页面自动收窄时高度会按原比例同步缩放，不会纵向拉伸变形。</p>
+ * 错误率监控：SLA 健康度仪表盘。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz44ErrorRateTest {
 
@@ -71,7 +60,6 @@ public class JQuickBiz44ErrorRateTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/44_error_rate.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

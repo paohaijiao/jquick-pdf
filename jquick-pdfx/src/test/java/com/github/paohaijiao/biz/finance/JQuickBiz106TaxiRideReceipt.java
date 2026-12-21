@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 106：出租汽车专用发票 / 网约车行程单（finance 领域第 7 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/finance/106_taxi_ride_receipt.xml} 中。</p>
- *
- * <p>对标出租汽车专用发票与网约车行程单票样：上下车地点与时间、车牌号码、</p>
- * <p>起步价、里程费、等候费与平台服务费明细。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/106_taxi_ride_receipt.pdf}。</p>
+ * 出租汽车专用发票 / 网约车行程单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz106TaxiRideReceipt {
 

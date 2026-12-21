@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 107：铁路车票 / 客运票 / 航空运输电子客票行程单（finance 领域第 8 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/finance/107_travel_ticket_itinerary.xml} 中。</p>
- *
- * <p>对标航空运输电子客票行程单与铁路车票票样：旅客身份信息、行程、航班车次、</p>
- * <p>票价与民航发展基金、燃油附加费明细。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/107_travel_ticket_itinerary.pdf}。</p>
+ * 铁路车票 / 客运票 / 航空运输电子客票行程单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz107TravelTicketItinerary {
 

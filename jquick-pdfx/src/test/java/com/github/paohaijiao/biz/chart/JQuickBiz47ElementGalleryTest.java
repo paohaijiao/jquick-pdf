@@ -33,39 +33,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * 元素与属性全集演示：jquick-pdf 模板元素与样式属性的集中对照示例。
- *
- * <p>与 16~46 的业务报表不同，本示例不承载业务语义，只用于把前 31 份模板未覆盖到的
- * 元素与属性集中演示一遍，方便写模板时直接照抄。覆盖范围：</p>
- * <ul>
- *     <li>标题元素：{@code h1} ~ {@code h6} 共 6 级</li>
- *     <li>文本属性：bold / italic / underline / lineThrough / characterSpacing /
- *     wordSpacing / opacity / color 及其组合</li>
- *     <li>列表三态：{@code listStyleType:disc}、{@code listType=ordered}、
- *     {@code listStyleType:none}</li>
- *     <li>表单元素：{@code button}、{@code checkbox}（含 {@code checked}）、
- *     {@code comboBoxField}、{@code textArea}</li>
- *     <li>结构元素：{@code tree}（绑定 {@link TreeNode}）、{@code tab}、{@code svg}、
- *     {@code lineSeparator}</li>
- *     <li>几何与盒模型属性：{@code borderRadius} 与四角独立圆角、{@code maxWidth} /
- *     {@code minHeight}、{@code verticalAlignment:middle|bottom}、
- *     {@code relativePosition}、{@code angleInRadians}</li>
- *     <li>分页元素：{@code areaBreak}、{@code htmlPageBreak}（next_page / next_area /
- *     last_page）与 {@code keepTogether}</li>
- * </ul>
- *
- * <p>{@code template} 元素（{@code <template>&name</template>}）当前实现会直接抛出
- * “not support http template render”，因此本示例只做说明、不做演示。</p>
- *
- * <p>模板：{@code report/biz/47_element_attribute_gallery.xml}；图表以 SVG 文本绑定到
- * {@code ${svg}}，树形数据绑定到 {@code ${treeRoot}}，输出到
- * {@code D:\test\biz\47_element_attribute_gallery.pdf}。</p>
- *
- * <p>图表尺寸说明：{@code <svg>} 只声明宽度、不声明高度，宽度被页面收窄时高度按原比例
- * 同步缩放，不会纵向拉伸变形。</p>
+ * 模板元素与样式属性全集演示。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz47ElementGalleryTest {
 
@@ -109,7 +79,6 @@ public class JQuickBiz47ElementGalleryTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/47_element_attribute_gallery.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（页头双栏、分组并排、页脚三栏）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

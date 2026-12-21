@@ -37,11 +37,9 @@ import java.util.Arrays;
 import java.util.List;
 
 /**
- * packageName com.github.paohaijiao.ele
+ * 多重折线图渲染示例。
  *
  * @author Martin
- * @version 1.0.0
- * @since 2025/11/4
  */
 public class JQuickMutipleLineTest {
 
@@ -52,10 +50,18 @@ public class JQuickMutipleLineTest {
         JGraphContainer graphContainer = new JGraphContainer();
         graphContainer.setType(JChartType.MultipleLine);
         List<String> months = Arrays.asList("1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月");
-        List<Double> productA = Arrays.asList(120.0, 135.0, 148.0, 162.0, 175.0, 190.0, 205.0, 218.0, 230.0, 245.0, 258.0, 270.0);
-        List<Double> productB = Arrays.asList(95.0, 108.0, 112.0, 130.0, 125.0, 145.0, 150.0, 168.0, 172.0, 185.0, 190.0, 200.0);
-        List<Double> productC = Arrays.asList(80.0, 82.0, 85.0, 88.0, 90.0, 92.0, 95.0, 98.0, 100.0, 102.0, 105.0, 108.0);
-        List<Double> productD = Arrays.asList(45.0, 58.0, 72.0, 89.0, 105.0, 128.0, 150.0, 175.0, 198.0, 225.0, 248.0, 275.0);
+        List<Double> productA = Arrays.asList(
+                120.0, 135.0, 148.0, 162.0, 175.0, 190.0, 205.0, 218.0, 230.0, 245.0, 258.0, 270.0
+        );
+        List<Double> productB = Arrays.asList(
+                95.0, 108.0, 112.0, 130.0, 125.0, 145.0, 150.0, 168.0, 172.0, 185.0, 190.0, 200.0
+        );
+        List<Double> productC = Arrays.asList(
+                80.0, 82.0, 85.0, 88.0, 90.0, 92.0, 95.0, 98.0, 100.0, 102.0, 105.0, 108.0
+        );
+        List<Double> productD = Arrays.asList(
+                45.0, 58.0, 72.0, 89.0, 105.0, 128.0, 150.0, 175.0, 198.0, 225.0, 248.0, 275.0
+        );
         JMultiLineChartData chartData = new JMultiLineChartData();
         chartData.setXAxisLabels(months);
         chartData.setWidth(900);

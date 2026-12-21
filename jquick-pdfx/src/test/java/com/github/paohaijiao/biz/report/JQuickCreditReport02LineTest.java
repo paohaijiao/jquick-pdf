@@ -32,13 +32,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * 统一信用报告 —— 风格 02：折线图（墨绿）
- *
- * <p>以 {@code report/credit_report_02_line.xml} 为模板，把折线图渲染成 SVG 后
- * 绑定到模板中的 {@code ${svg}} 占位符，输出到 {@code D:\test\creditreport\02_line.pdf}。</p>
+ * 统一信用报告：折线图（墨绿）。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickCreditReport02LineTest {
 
@@ -67,7 +63,6 @@ public class JQuickCreditReport02LineTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "creditreport/02_line.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局：图表与其右侧的指标说明面板在宽度允许时并排，而不是换行堆叠。
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

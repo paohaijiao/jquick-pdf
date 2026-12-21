@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 134：保税货物备案单 / 跨境电商清单（customs 领域第 10 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/customs/134_bonded_goods_record.xml} 中。</p>
- *
- * <p>保税货物备案单 / 跨境电商清单：监管区域与 E 账册编号、备案类型、</p>
- * <p>逐项商品 HS 编码与备案金额、申报与海关签章栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/134_bonded_goods_record.pdf}。</p>
+ * 保税货物备案单 / 跨境电商清单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz134BondedGoodsRecord {
 

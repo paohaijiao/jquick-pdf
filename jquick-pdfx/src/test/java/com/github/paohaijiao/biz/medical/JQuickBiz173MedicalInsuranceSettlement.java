@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 173：医疗保险结算单 / 异地就医结算回执（medical 领域第 4 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/medical/173_medical_insurance_settlement.xml} 中。</p>
- *
- * <p>医疗保险结算单 / 异地就医结算回执：参保地与就医地、就医类型与备案信息，</p>
- * <p>逐类费用（发生额、统筹支付、账户支付、自付）与结算结果、医保经办与参保人签收栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/173_medical_insurance_settlement.pdf}。</p>
+ * 医疗保险结算单 / 异地就医结算回执 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz173MedicalInsuranceSettlement {
 

@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 171：医疗门诊收费票据 / 住院收费发票（medical 领域第 2 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/medical/171_medical_charge_invoice.xml} 中。</p>
- *
- * <p>医疗门诊 / 住院收费票据：票据代码号码与医疗机构、患者与医保信息，</p>
- * <p>逐项收费明细（规格、数量、单价、金额、医保类别）、总费用与医保结算、签章栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/171_medical_charge_invoice.pdf}。</p>
+ * 医疗门诊收费票据 / 住院收费发票 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz171MedicalChargeInvoice {
 

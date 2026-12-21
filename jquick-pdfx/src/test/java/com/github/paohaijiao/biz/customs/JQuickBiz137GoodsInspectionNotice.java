@@ -26,19 +26,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 137：货物查验通知单 / 查验结果单（customs 领域第 13 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/customs/137_goods_inspection_notice.xml} 中。</p>
- *
- * <p>货物查验通知单 / 查验结果单：通知单号与查验地点、查验类型与到场要求，</p>
- * <p>逐项查验项目与判定处置、查验结论与双方签收栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/137_goods_inspection_notice.pdf}。</p>
+ * 货物查验通知单 / 查验结果单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz137GoodsInspectionNotice {
 

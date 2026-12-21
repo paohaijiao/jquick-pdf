@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 119：红字增值税专用发票（finance 领域第 20 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/finance/119_red_offset_invoice.xml} 中。</p>
- *
- * <p>红字冲销发票：对应信息表编号与蓝字发票号码、逐行负数数量金额税额、</p>
- * <p>红冲价税合计大小写与发票专用章占位。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/119_red_offset_invoice.pdf}。</p>
+ * 红字增值税专用发票 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz119RedOffsetInvoice {
 

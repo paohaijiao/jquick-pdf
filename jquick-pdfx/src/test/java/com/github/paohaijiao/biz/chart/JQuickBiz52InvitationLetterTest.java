@@ -25,19 +25,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * 邀请函 Demo 52：会议邀请函（正式函件场景）
- *
- * <p>业务场景：行业协会向会员单位发出会议邀请，需以正式函件格式呈现主办单位、
- * 称谓、邀请事由、会议议程、参会信息与落款日期。</p>
- *
- * <p>版式：函件结构——居中大标题（字距拉开）+ 左对齐称谓 + 两个全角空格缩进的正文段落 +
- * 三列会议议程表 + 三栏参会信息盒 + 右对齐落款 + 页脚联络方式。</p>
- *
- * <p>本模板为纯版式 Demo，不含图表，因此不需要绑定 {@code svg} 变量；
- * 模板：{@code report/biz/52_invitation_letter.xml}，输出：{@code D:\test\biz\52_invitation_letter.pdf}。</p>
+ * 会议邀请函版式：正式函件。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz52InvitationLetterTest {
 
@@ -51,7 +41,6 @@ public class JQuickBiz52InvitationLetterTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/52_invitation_letter.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（参会信息三栏、页脚联络方式两端对齐）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         byte[] bytes = factory.executeResource("report/biz/52_invitation_letter.xml");

@@ -33,20 +33,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 业务场景 Demo 37：项目状态分布（政府投资项目监管平台）
- *
- * <p>业务场景：项目监管平台按"在建 / 已完工 / 前期 / 暂停"四大状态对政府投资项目分组，
- * 以矩形面积表示项目投资额，用于把握投资进度与资金沉淀情况。</p>
- * <p>实际图表类型：{@link JChartType#TREEMAP} 矩形树图（矩形面积正比于投资额，squarify 交错布局，相近色系为一组状态）。</p>
- *
- * <p>模板：{@code report/biz/37_project_status_treemap.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\37_project_status_treemap.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 420pt（宽 × 高）的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，因此宽度被页面自动收窄时高度会按原比例同步缩放，不会纵向拉伸变形。</p>
+ * 项目状态分布：按投资额矩形树图。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz37ProjectStatusTreemapTest {
 
@@ -138,7 +127,6 @@ public class JQuickBiz37ProjectStatusTreemapTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/37_project_status_treemap.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

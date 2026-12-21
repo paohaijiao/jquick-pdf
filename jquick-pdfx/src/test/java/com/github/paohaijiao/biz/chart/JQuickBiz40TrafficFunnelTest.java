@@ -32,20 +32,9 @@ import java.util.Arrays;
 import java.util.Collections;
 
 /**
- * 业务场景 Demo 40：流量转化漏斗（政务服务平台 / 线上办件）
- *
- * <p>业务场景：政务服务平台统计线上办件的全流程转化，从访问到实名认证、表单填写、
- * 材料上传直至提交成功，用于识别流程堵点、优化办事体验，主色采用沉稳青绿 #006064。</p>
- * <p>实际图表类型：{@link JChartType#Funnel} 漏斗图（展示办件流程各环节的逐级递减）。</p>
- *
- * <p>模板：{@code report/biz/40_traffic_funnel.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\40_traffic_funnel.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 400pt（宽 × 高）的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，因此宽度被页面自动收窄时高度会按原比例同步缩放，不会纵向拉伸变形。</p>
+ * 流量转化漏斗：线上办件各环节递减。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz40TrafficFunnelTest {
 
@@ -73,7 +62,6 @@ public class JQuickBiz40TrafficFunnelTest {
                                         new DataItem("材料上传", 39600),
                                         new DataItem("提交成功", 31400)
                                 ))))
-                // 与主色 #006064 同色系的低饱和青绿渐变，依次变浅
                 .colors(
                         new Color(0, 96, 100),
                         new Color(0, 121, 122),
@@ -92,7 +80,6 @@ public class JQuickBiz40TrafficFunnelTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/40_traffic_funnel.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

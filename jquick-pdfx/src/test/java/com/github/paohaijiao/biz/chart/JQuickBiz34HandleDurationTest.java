@@ -32,20 +32,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * 业务场景 Demo 34：业务办理时长分布（政务窗口服务）
- *
- * <p>业务场景：政务窗口按办理时长区间统计业务办件量，用于分析窗口服务效率与长尾事项。</p>
- * <p>实际图表类型：{@link JChartType#BAR} 柱状图。<b>jquick-pdf 无直方图（Histogram）渲染器，
- * 实际使用柱状图 BAR 替代直方图</b>：预先将时长分箱，以「时长区间」为类目、「办件量」为柱高呈现分布形态。</p>
- *
- * <p>模板：{@code report/biz/34_handle_duration.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\34_handle_duration.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 380pt（宽 × 高）的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，因此宽度被页面自动收窄时高度会按原比例同步缩放，不会纵向拉伸变形。</p>
+ * 业务办理时长分布：时长分箱柱状图。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz34HandleDurationTest {
 
@@ -73,7 +62,6 @@ public class JQuickBiz34HandleDurationTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/34_handle_duration.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

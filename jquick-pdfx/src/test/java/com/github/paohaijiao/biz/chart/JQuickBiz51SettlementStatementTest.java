@@ -25,20 +25,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * 结算单 Demo 51：工程材料结算单（工程财务场景）
- *
- * <p>业务场景：工程项目的甲乙双方按供货期结算货款，需在单据上同时体现双方主体信息、
- * 费用明细、金额大写小写、收款账户与盖章位，作为付款依据归档。</p>
- *
- * <p>版式：居中标题 + 上下细线；甲乙双方并列双盒（盒头深色条）；费用明细五列表且
- * 合计金额直接落在末行高亮单元格；大写/小写金额条；收款账户与结算说明左右并排；
- * 底部「左侧备注 + 右侧盖章框（内容垂直居中）」。</p>
- *
- * <p>本模板为纯版式 Demo，不含图表，因此不需要绑定 {@code svg} 变量；
- * 模板：{@code report/biz/51_settlement_statement.xml}，输出：{@code D:\test\biz\51_settlement_statement.pdf}。</p>
+ * 工程材料结算单版式：费用明细与金额。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz51SettlementStatementTest {
 
@@ -52,7 +41,6 @@ public class JQuickBiz51SettlementStatementTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/51_settlement_statement.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（双方双盒并排、金额条两端对齐、盖章区）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         byte[] bytes = factory.executeResource("report/biz/51_settlement_statement.xml");

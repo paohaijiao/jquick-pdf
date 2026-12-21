@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 161：财政补贴申领单 / 补贴拨付回执（gov 领域第 7 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/gov/161_subsidy_application_receipt.xml} 中。</p>
- *
- * <p>财政补贴申领单 / 补贴拨付回执：补贴政策与文号、申领单位与拨付账户，</p>
- * <p>逐项补贴项目（投资额、比例、核定补贴额）与合计、三方签章栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/161_subsidy_application_receipt.pdf}。</p>
+ * 财政补贴申领单 / 补贴拨付回执 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz161SubsidyApplicationReceipt {
 

@@ -35,11 +35,9 @@ import java.util.*;
 import java.util.List;
 
 /**
- * packageName com.github.paohaijiao.ele
+ * 气泡图渲染示例。
  *
  * @author Martin
- * @version 1.0.0
- * @since 2025/11/4
  */
 public class JQuickBubbleTest {
 

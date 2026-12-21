@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 179：药品处方单 / 处方收费核对单（medical 领域第 10 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/medical/179_prescription_charge_check.xml} 中。</p>
- *
- * <p>药品处方单 / 处方收费核对单：处方编号与类型、临床诊断、医师与药师，</p>
- * <p>逐项处方药品（规格、数量、用法用量、金额）与四查十对核对结果、三方签字栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/179_prescription_charge_check.pdf}。</p>
+ * 药品处方单 / 处方收费核对单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz179PrescriptionChargeCheck {
 

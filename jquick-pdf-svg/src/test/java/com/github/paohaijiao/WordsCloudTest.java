@@ -27,14 +27,9 @@ import java.util.Arrays;
 
 
 /**
- * @ClassName BarCharTest
- * @Description: Description
- * @Author: gou
- * @CreateDate: 2025/6/13 6:52
- * @UpdateUser: UpdateUser
- * @UpdateDate: 2025/6/13 6:52
- * @UpdateRemark:
- * @Version: 1.0
+ * 词云图渲染示例。
+ *
+ * @author gou
  */
 public class WordsCloudTest {
 

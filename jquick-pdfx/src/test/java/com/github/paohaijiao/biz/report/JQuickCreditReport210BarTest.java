@@ -33,16 +33,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * 统一信用报告 —— 编号 210：进度条 + 条形图
- *
- * <p>进度条由 {@code @JQuickSpi} 注册的 {@code JProgressBarChartRenderer} 渲染，
- * 通过 {@link JChartRendererFactory#renderChart(JChartType, JOption)} 取 SVG，
- * 与条形图一起绑定到 {@code report/credit_report_210_progress_bar.xml} 的
- * {@code ${progress}}、{@code ${svg}} 占位符，输出到
- * {@code D:\test\creditreport\210_credit_report_progress.pdf}。</p>
+ * 统一信用报告 —— 编号 210：进度条 + 条形图。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickCreditReport210BarTest {
 
@@ -61,7 +54,6 @@ public class JQuickCreditReport210BarTest {
         }
         File output = new File(dir, "210_credit_report_progress.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局：图表与其右侧的说明面板在宽度允许时并排，而不是换行堆叠。
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", barSvg);

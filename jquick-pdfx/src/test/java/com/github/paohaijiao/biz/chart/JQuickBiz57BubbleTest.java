@@ -37,20 +37,9 @@ import java.util.Map;
 import java.util.Random;
 
 /**
- * 业务场景 Demo 57：城市空气质量监测气泡图（生态环境监测）
- *
- * <p>业务场景：生态环境监测中心对城市空气质量进行逐日监测，以气泡图展示
- * 日期（X 轴）、AQI 数值（Y 轴）、PM2.5 浓度（气泡大小）以及空气质量等级（气泡颜色）。</p>
- * <p>实际图表类型：{@link JChartType#Bubble} 气泡图。</p>
- *
- * <p>模板：{@code report/biz/57_bubble.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\57_bubble.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 380pt 的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，宽度被页面自动收窄时高度会按原比例同步缩放。</p>
+ * 空气质量监测：日期×AQI 气泡图。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz57BubbleTest {
 

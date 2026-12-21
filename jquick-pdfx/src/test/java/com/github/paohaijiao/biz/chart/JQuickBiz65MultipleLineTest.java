@@ -32,20 +32,9 @@ import java.util.Arrays;
 import java.util.List;
 
 /**
- * 业务场景 Demo 65：三大业务板块月度营收走势（经营分析）
- *
- * <p>业务场景：经营分析部门以多重折线图展示软件、硬件、服务三条业务线
- * 2024 年逐月营收变化趋势。</p>
- * <p>实际图表类型：{@link JChartType#MultipleLine} 多重折线图。</p>
- *
- * <p>模板：{@code report/biz/65_multipleLine.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\65_multipleLine.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt 宽的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，宽度被页面自动收窄时高度会按原比例同步缩放。</p>
+ * 三大板块营收走势：多重折线月度对比。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz65MultipleLineTest {
 
@@ -68,21 +57,27 @@ public class JQuickBiz65MultipleLineTest {
         JMultiLineChartData.LineData software = new JMultiLineChartData.LineData();
         software.setName("软件");
         software.setLegendText("软件业务");
-        software.setValues(Arrays.asList(320.0, 335.0, 350.0, 368.0, 385.0, 402.0, 420.0, 438.0, 455.0, 472.0, 490.0, 510.0));
+        software.setValues(Arrays.asList(
+                320.0, 335.0, 350.0, 368.0, 385.0, 402.0, 420.0, 438.0, 455.0, 472.0, 490.0, 510.0
+        ));
         software.setLineColor(new Color(0, 96, 100));
         software.setLineWidth(2.5f);
 
         JMultiLineChartData.LineData hardware = new JMultiLineChartData.LineData();
         hardware.setName("硬件");
         hardware.setLegendText("硬件业务");
-        hardware.setValues(Arrays.asList(420.0, 410.0, 435.0, 390.0, 405.0, 425.0, 440.0, 430.0, 450.0, 460.0, 475.0, 485.0));
+        hardware.setValues(Arrays.asList(
+                420.0, 410.0, 435.0, 390.0, 405.0, 425.0, 440.0, 430.0, 450.0, 460.0, 475.0, 485.0
+        ));
         hardware.setLineColor(new Color(38, 166, 154));
         hardware.setLineWidth(2.5f);
 
         JMultiLineChartData.LineData service = new JMultiLineChartData.LineData();
         service.setName("服务");
         service.setLegendText("服务业务");
-        service.setValues(Arrays.asList(180.0, 195.0, 210.0, 228.0, 245.0, 262.0, 280.0, 300.0, 322.0, 345.0, 368.0, 392.0));
+        service.setValues(Arrays.asList(
+                180.0, 195.0, 210.0, 228.0, 245.0, 262.0, 280.0, 300.0, 322.0, 345.0, 368.0, 392.0
+        ));
         service.setLineColor(new Color(77, 182, 172));
         service.setLineWidth(2.5f);
 

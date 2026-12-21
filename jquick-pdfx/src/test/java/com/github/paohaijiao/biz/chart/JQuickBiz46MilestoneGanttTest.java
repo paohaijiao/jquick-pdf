@@ -32,20 +32,9 @@ import java.io.IOException;
 import java.util.Arrays;
 
 /**
- * 业务场景 Demo 46：重点项目里程碑进度甘特图（项目监管平台）
- *
- * <p>业务场景：市重点项目建设监管平台展示城东新区综合交通枢纽项目从可研批复到竣工验收的里程碑排期与进度偏差。</p>
- * <p>实际图表类型：{@link JChartType#Gantt} 甘特图（横向宽图，横轴按周，纵轴为里程碑行）。</p>
- *
- * <p>模板：{@code report/biz/46_milestone_gantt.xml}；甘特图以 SVG 文本形式绑定到模板的 {@code ${svg}} 占位符，
- * 输出到 {@code D:\test\biz\46_milestone_gantt.pdf}。</p>
- *
- * <p>图表尺寸说明：甘特图渲染器画布固定 872pt × 282pt（横向宽图）；横轴时间刻度共 7 个（第1周—第7周），
- * 每个刻度间隔 60 分钟单位即代表 1 周，任务条按「起始周 + 持续周数」换算。模板中 {@code <svg>} 只声明宽度、
- * 不声明高度，宽度被页面自动收窄时高度按原比例同步缩放，不会纵向拉伸变形。</p>
+ * 项目里程碑：排期与进度偏差甘特图。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz46MilestoneGanttTest {
 
@@ -91,7 +80,6 @@ public class JQuickBiz46MilestoneGanttTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/46_milestone_gantt.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

@@ -32,19 +32,9 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * 场景 77：项目周报 PDF（模板文件 + bind 数据注入版，SVG 图表 + 多页自动分页）。
- *
- * <p>本类不定义任何实体类，全部数据通过 {@link JQuickPdfFactory#bindAll(Map)}
- * 以 key-value 形式注入；版式全部落在模板文件
- * {@code report/biz/77_weekly_report.xml} 中。</p>
- *
- * <p>SVG 图表：用 {@link JChartRendererFactory} 把「计划完成率柱状 + 实际完成率折线」渲染成
- * SVG 字符串，bind 为 {@code progressSvg} 变量，模板中 {@code <svg style="width:470pt">${progressSvg}</svg>}。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/77_weekly_report.pdf}。</p>
+ * 项目周报 PDF 场景。
  *
  * @author Martin
- * @version 2.0.0
  */
 public class JQuickBiz77WeeklyReport {
 

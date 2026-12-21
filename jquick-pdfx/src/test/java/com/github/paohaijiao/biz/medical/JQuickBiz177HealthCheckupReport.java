@@ -26,19 +26,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 177：健康体检筛查报告单 / 体检项目清单（medical 领域第 8 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/medical/177_health_checkup_report.xml} 中。</p>
- *
- * <p>健康体检筛查报告单 / 体检项目清单：体检编号与机构、体检人信息，</p>
- * <p>逐项体检结果（结果、单位、参考范围、提示、科室）与健康指导建议、主检医师签字栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/177_health_checkup_report.pdf}。</p>
+ * 健康体检筛查报告单 / 体检项目清单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz177HealthCheckupReport {
 

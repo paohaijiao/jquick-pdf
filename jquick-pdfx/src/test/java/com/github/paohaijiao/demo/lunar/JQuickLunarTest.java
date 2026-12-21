@@ -36,11 +36,9 @@ import java.io.IOException;
 import java.util.ArrayList;
 
 /**
- * packageName com.github.paohaijiao.ele
+ * 农历图渲染示例。
  *
  * @author Martin
- * @version 1.0.0
- * @since 2025/11/4
  */
 public class JQuickLunarTest {
     public static final String path = JQuickConstant.path;

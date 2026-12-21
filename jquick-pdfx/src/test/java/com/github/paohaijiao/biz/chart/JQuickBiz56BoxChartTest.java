@@ -32,21 +32,9 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * 业务场景 Demo 56：产线质量指标分布盒须图（质量管理）
- *
- * <p>业务场景：质量管理部门对多条产线的关键尺寸进行统计过程控制（SPC），
- * 用盒须图（箱线图）展示各产线数据的最小值、下四分位数（Q1）、中位数、
- * 上四分位数（Q3）、最大值以及离群值，用于评估过程稳定性。</p>
- * <p>实际图表类型：{@link JChartType#BOXPLOT} 盒须图。</p>
- *
- * <p>模板：{@code report/biz/56_boxchart.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\56_boxchart.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 380pt 的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，宽度被页面自动收窄时高度会按原比例同步缩放。</p>
+ * 产线质量指标：SPC 盒须图分布。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz56BoxChartTest {
 

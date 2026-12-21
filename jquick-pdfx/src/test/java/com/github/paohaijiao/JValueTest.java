@@ -27,13 +27,9 @@ import org.junit.Test;
 import java.io.IOException;
 
 /**
- * packageName com.github.paohaijiao
+ * 取值与枚举单元测试。
  *
  * @author Martin
- * @version 1.0.0
- * @className JValueTest
- * @date 2025/6/22
- * @description
  */
 public class JValueTest {
 

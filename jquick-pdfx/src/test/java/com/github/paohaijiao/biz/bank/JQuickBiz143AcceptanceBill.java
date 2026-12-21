@@ -26,19 +26,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 143：银行承兑汇票 / 商业承兑汇票（bank 领域第 4 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/bank/143_acceptance_bill.xml} 中。</p>
- *
- * <p>银行承兑汇票 / 商业承兑汇票：汇票号码与类型、出票与到期日期、</p>
- * <p>出票人收款人账户、大小写金额、背书转让连续记录与承兑行签章栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/143_acceptance_bill.pdf}。</p>
+ * 银行承兑汇票 / 商业承兑汇票 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz143AcceptanceBill {
 

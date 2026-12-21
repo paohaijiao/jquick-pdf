@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 114：付款申请单（finance 领域第 15 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/finance/114_payment_request.xml} 中。</p>
- *
- * <p>付款申请单：申请部门与申请人、收款单位银行账户、付款明细（含已付金额与本次申请额）、</p>
- * <p>付款事由与审批链（申请人 / 部门负责人 / 财务复核 / 总经理批准）。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/114_payment_request.pdf}。</p>
+ * 付款申请单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz114PaymentRequest {
 

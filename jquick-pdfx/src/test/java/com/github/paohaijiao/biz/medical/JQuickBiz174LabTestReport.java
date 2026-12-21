@@ -26,19 +26,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 174：检查检验报告单 / 化验回执单（medical 领域第 5 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/medical/174_lab_test_report.xml} 中。</p>
- *
- * <p>检查检验报告单 / 化验回执单：报告编号与标本信息、检验项目组，</p>
- * <p>逐项检验结果（结果、单位、参考范围、提示、方法）与检验提示、检验 / 审核签字栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/174_lab_test_report.pdf}。</p>
+ * 检查检验报告单 / 化验回执单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz174LabTestReport {
 

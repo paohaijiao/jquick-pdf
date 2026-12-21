@@ -30,20 +30,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * 业务场景 Demo 60：股票日 K 线图（投资研究）
- *
- * <p>业务场景：投资研究部门以 K 线（蜡烛图）展示某股票 2024 年 12 月的日交易数据，
- * 实体为开收盘价区间，上下影线为最高与最低价，用于技术分析。</p>
- * <p>实际图表类型：{@link JChartType#K} K 线图。</p>
- *
- * <p>模板：{@code report/biz/60_k_chart.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\60_k_chart.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 380pt 的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，宽度被页面自动收窄时高度会按原比例同步缩放。</p>
+ * 股票日 K 线：开收高低价蜡烛图。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz60KChartTest {
 

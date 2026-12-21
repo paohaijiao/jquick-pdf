@@ -36,22 +36,9 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * 业务场景 Demo 45：存量业务分层（资产运营 / 存量客户经营）
- *
- * <p>业务场景：存量业务管理按账龄（月）与综合收益率（%）对存量资产分层，气泡大小表示存量规模，
- * 颜色表示分层（核心 / 成长 / 观察），用于存量资产的结构诊断与经营策略调整。</p>
- * <p>实际图表类型：{@link JChartType#Bubble} 气泡图。选题原拟用散点图，但 Demo 29 已使用
- * {@link JChartType#SCATTER} 散点图，为避免图表类型重复，本 Demo 改用气泡图——气泡图在散点
- * 二维坐标基础上增加了"气泡大小=存量规模"这一维度，能同时表达账龄、收益率与规模三重信息。</p>
- *
- * <p>模板：{@code report/biz/45_stock_bubble.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\45_stock_bubble.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 400pt（宽 × 高）的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，因此宽度被页面自动收窄时高度会按原比例同步缩放，不会纵向拉伸变形。</p>
+ * 存量业务分层：账龄×收益率气泡图。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz45StockBubbleTest {
 
@@ -153,7 +140,6 @@ public class JQuickBiz45StockBubbleTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/45_stock_bubble.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

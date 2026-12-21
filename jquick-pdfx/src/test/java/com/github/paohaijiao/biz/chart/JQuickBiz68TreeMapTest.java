@@ -34,20 +34,9 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
- * 业务场景 Demo 68：集团各板块营收占比矩形树图（战略规划）
- *
- * <p>业务场景：战略规划部门以矩形树图展示集团各业务板块及子业务线的营收占比，
- * 矩形面积代表营收规模，颜色区分不同板块。</p>
- * <p>实际图表类型：{@link JChartType#TREEMAP} 矩形树图。</p>
- *
- * <p>模板：{@code report/biz/68_treemap.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\68_treemap.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 380pt 的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，宽度被页面自动收窄时高度会按原比例同步缩放。</p>
+ * 集团板块营收占比：矩形树图。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz68TreeMapTest {
 
@@ -57,14 +46,11 @@ public class JQuickBiz68TreeMapTest {
     private static final Map<String, Color> CATEGORY_COLORS = new HashMap<>();
 
     static {
-        // 板块色：参考 ECharts 经典配色的柔和色系（蓝 / 绿 / 琥珀 / 紫），
-        // 饱和度适中、观感协调，同时四个色相差异明显便于区分
         DEPARTMENT_COLORS.put("主营业务", new Color(84, 112, 198));   // #5470C6 柔和蓝
         DEPARTMENT_COLORS.put("创新业务", new Color(145, 204, 117));  // #91CC75 柔和绿
         DEPARTMENT_COLORS.put("支撑服务", new Color(250, 200, 88));   // #FAC858 柔和琥珀
         DEPARTMENT_COLORS.put("其他业务", new Color(154, 96, 180));   // #9A60B4 柔和紫
 
-        // 子类目色：在所属板块色相上做同色系深浅渐变，整体和谐统一
         CATEGORY_COLORS.put("软件产品", new Color(62, 95, 168));
         CATEGORY_COLORS.put("硬件产品", new Color(84, 112, 198));
         CATEGORY_COLORS.put("解决方案", new Color(122, 147, 220));

@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 141：单位银行账户对账单 / 流水明细单（bank 领域第 2 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/bank/141_bank_statement.xml} 中。</p>
- *
- * <p>单位银行账户对账单：账户信息与对账期间、期初 / 期末余额、</p>
- * <p>逐笔流水（凭证号、摘要、收入支出、余额）与本月合计、银企双签栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/141_bank_statement.pdf}。</p>
+ * 单位银行账户对账单 / 流水明细单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz141BankStatement {
 

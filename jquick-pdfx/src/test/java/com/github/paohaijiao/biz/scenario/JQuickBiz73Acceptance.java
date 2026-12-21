@@ -29,21 +29,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 场景 73：项目验收单 PDF（多页、大段描述、甲乙双方签名，模板文件 + bind 数据注入版）。
- *
- * <p>本类不定义任何实体类，全部数据通过 {@link JQuickPdfFactory#bindAll(Map)}
- * 以 key-value 形式注入；版式全部落在模板文件 {@code report/biz/73_acceptance.xml} 中。
- * 验收项逐条 bind 为 chkNameN / chkStdN / chkResultN / chkRemarkN；
- * 验收结论按段 bind 为 conclusion1~4。</p>
- *
- * <p>产物目录约定：</p>
- * <ul>
- *   <li>PDF：{@code D:/test/pdf/73_acceptance.pdf}</li>
- *   <li>签名：{@code D:/test/image/73_sign_a.png}、{@code D:/test/image/73_sign_b.png}</li>
- * </ul>
+ * 项目验收单 PDF 场景。
  *
  * @author Martin
- * @version 2.0.0
  */
 public class JQuickBiz73Acceptance {
 

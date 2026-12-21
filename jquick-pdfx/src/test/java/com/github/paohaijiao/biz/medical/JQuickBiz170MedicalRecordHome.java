@@ -26,19 +26,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 170：门诊病历 / 住院病案首页（medical 领域第 1 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/medical/170_medical_record_home.xml} 中。</p>
- *
- * <p>门诊病历 / 住院病案首页：病案号与医疗机构、患者与医保信息、入出院诊断，</p>
- * <p>逐日诊疗经过记录与医嘱处置、病案质控与科主任签字栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/170_medical_record_home.pdf}。</p>
+ * 门诊病历 / 住院病案首页 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz170MedicalRecordHome {
 

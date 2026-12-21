@@ -29,20 +29,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 场景 74：人事-入职通知 PDF（红头文件样式，单页，模板文件 + bind 数据注入版）。
- *
- * <p>本类不定义任何实体类，全部数据通过 {@link JQuickPdfFactory#bindAll(Map)}
- * 以 key-value 形式注入；版式全部落在模板文件 {@code report/biz/74_onboard_notice.xml} 中。
- * 报到材料逐条 bind 为 material1~6。</p>
- *
- * <p>产物目录约定：</p>
- * <ul>
- *   <li>PDF：{@code D:/test/pdf/74_onboard_notice.pdf}</li>
- *   <li>logo：{@code D:/test/image/74_logo.png}</li>
- * </ul>
+ * 人事-入职通知 PDF 场景。
  *
  * @author Martin
- * @version 2.0.0
  */
 public class JQuickBiz74OnboardNotice {
 

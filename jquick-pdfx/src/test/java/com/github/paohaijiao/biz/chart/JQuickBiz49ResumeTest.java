@@ -25,19 +25,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * 简历 Demo 49：个人简历（招聘 / 人才档案场景）
- *
- * <p>业务场景：把候选人信息排版成可直接投递的单页简历，左栏集中展示姓名、
- * 联系方式、核心技能与证书，右栏按「个人简介 / 工作经历 / 项目经验 / 教育背景」展开。</p>
- *
- * <p>版式：左右双栏，左栏 185px 深蓝底白字侧栏；右栏正文各小节统一使用「左侧竖条标题」，
- * 工作与项目经历采用「时间 + 左色条」的时间轴结构。</p>
- *
- * <p>本模板为纯版式 Demo，不含图表，因此不需要绑定 {@code svg} 变量；
- * 模板：{@code report/biz/49_resume.xml}，输出：{@code D:\test\biz\49_resume.pdf}。</p>
+ * 个人简历版式：左右双栏单页简历。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz49ResumeTest {
 
@@ -51,7 +41,6 @@ public class JQuickBiz49ResumeTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/49_resume.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（左右双栏 + 经历时间轴）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         byte[] bytes = factory.executeResource("report/biz/49_resume.xml");

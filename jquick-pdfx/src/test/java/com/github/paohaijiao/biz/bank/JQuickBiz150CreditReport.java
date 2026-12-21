@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 150：企业征信查询报告 / 信用报告（bank 领域第 11 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/bank/150_credit_report.xml} 中。</p>
- *
- * <p>企业征信查询报告 / 信用报告：被查询主体与查询原因、信用等级，</p>
- * <p>逐笔信贷记录（授信金额、余额、还款状态、逾期次数）与公共记录、征信中心签章栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/150_credit_report.pdf}。</p>
+ * 企业征信查询报告 / 信用报告 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz150CreditReport {
 

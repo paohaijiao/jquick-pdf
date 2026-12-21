@@ -28,16 +28,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 场景 75：人事-离职证明 PDF（标准制式公文，单页）。
- *
- * <p>本类不定义任何实体类，全部数据通过 {@link JQuickPdfFactory#bindAll(Map)}
- * 以 key-value 形式注入；版式全部落在模板文件
- * {@code report/biz/75_resignation_cert.xml} 中。</p>
- *
- * <p>产物目录约定：PDF 输出 {@code D:/test/pdf/}，印章等图片输出 {@code D:/test/image/}。</p>
+ * 人事-离职证明 PDF 场景。
  *
  * @author Martin
- * @version 2.0.0
  */
 public class JQuickBiz75ResignationCert {
 

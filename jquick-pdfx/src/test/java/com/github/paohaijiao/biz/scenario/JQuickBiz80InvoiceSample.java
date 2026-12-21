@@ -33,21 +33,9 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * 场景 80：增值税普通发票票样 PDF（模板文件 + bind 数据注入版，模拟票样，非真实发票）。
- *
- * <p>本类不定义任何实体类，全部数据通过 {@link JQuickPdfFactory#bindAll(Map)}
- * 以 key-value 形式注入；版式全部落在模板文件
- * {@code report/biz/80_invoice_sample.xml} 中。</p>
- *
- * <p>明细行逐条 bind 为 dN_xxx；金额（不含税 / 税额 / 价税合计 / 大写）由 Java 侧用
- * BigDecimal 计算后 bind。模板不支持 colspan，合计行空位逐列 '—' 占位。</p>
- *
- * <p><b>合规声明：本模板仅用于系统开发调试与打印样式验证，不是真实发票，不得用于报销、抵扣或任何税务用途。</b></p>
- *
- * <p>运行后输出：{@code D:/test/pdf/80_invoice_sample.pdf}。</p>
+ * 增值税普通发票票样 PDF 场景。
  *
  * @author Martin
- * @version 2.0.0
  */
 public class JQuickBiz80InvoiceSample {
 

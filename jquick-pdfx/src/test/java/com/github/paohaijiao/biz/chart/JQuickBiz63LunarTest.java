@@ -32,20 +32,9 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * 业务场景 Demo 63：2024 年 5 月农历日历（行政人事）
- *
- * <p>业务场景：行政人事部制作公历农历对照日历，标注传统节日与节气，
- * 便于员工安排工作与假期。</p>
- * <p>实际图表类型：{@link JChartType#Lunar} 农历日历图。</p>
- *
- * <p>模板：{@code report/biz/63_lunar.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\63_lunar.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt 宽的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，宽度被页面自动收窄时高度会按原比例同步缩放。</p>
+ * 农历日历：2024 年 5 月公历农历对照。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz63LunarTest {
 

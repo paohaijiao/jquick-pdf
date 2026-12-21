@@ -34,11 +34,9 @@ import java.io.IOException;
 import java.util.Arrays;
 
 /**
- * packageName com.github.paohaijiao.ele
+ * 横向条形图渲染示例。
  *
  * @author Martin
- * @version 1.0.0
- * @since 2025/11/4
  */
 public class JQuickHorizontalBarChartTest {
 

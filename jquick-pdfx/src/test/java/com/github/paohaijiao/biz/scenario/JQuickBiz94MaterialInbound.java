@@ -31,19 +31,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 场景 94：物资入库单（模板文件 + bind 数据注入版）。
- *
- * <p>本类不定义任何实体类，全部数据通过 {@link JQuickPdfFactory#bindAll(Map)} 注入；
- * 版式全部落在模板文件 {@code report/biz/94_material_inbound.xml} 中。</p>
- *
- * <p>明细行逐行 bind 为 iCode1~20 / iName1~20 / iSpec1~20 / iUnit1~20 / iQty1~20 /
- * iPrice1~20 / iAmount1~20；合计行逐列占位（引擎不支持 colspan）。</p>
- *
- * <p>产物：PDF {@code D:/test/pdf/94_material_inbound.pdf}；
- * 入库专用章 {@code D:/test/image/94_seal.png}。</p>
+ * 物资入库单 场景。
  *
  * @author Martin
- * @version 2.0.0
  */
 public class JQuickBiz94MaterialInbound {
 

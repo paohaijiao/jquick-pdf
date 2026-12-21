@@ -32,19 +32,9 @@ import java.io.IOException;
 import java.util.Arrays;
 
 /**
- * 业务场景 Demo 26：多区域多指标对比分组柱状图（企业经营分析）
- *
- * <p>业务场景：企业运营部对比华东、华南、华北、西部四个区域 1-6 月的业绩完成情况，用于半年度经营分析会。</p>
- * <p>实际图表类型：{@link JChartType#MultipleBar} 分组柱状图，横轴为月份、每个月份并列四根区域柱。</p>
- *
- * <p>模板：{@code report/biz/26_multi_metric_bar.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\26_multi_metric_bar.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt 宽的横版比例设计；模板中 {@code <svg>} 只声明宽度、不声明高度，
- * 宽度被页面自动收窄时高度会按原比例同步缩放，不会纵向拉伸变形。</p>
+ * 多区域多指标：四区域 1-6 月业绩分组柱状对比。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz26MultiMetricBarTest {
 
@@ -90,7 +80,6 @@ public class JQuickBiz26MultiMetricBarTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/26_multi_metric_bar.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

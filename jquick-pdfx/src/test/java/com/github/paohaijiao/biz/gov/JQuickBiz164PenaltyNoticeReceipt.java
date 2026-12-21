@@ -26,19 +26,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 164：行政处罚告知书 / 罚款缴款回执（gov 领域第 10 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/gov/164_penalty_notice_receipt.xml} 中。</p>
- *
- * <p>行政处罚告知书 / 罚款缴款回执：当事人与违法行为、违反条款与处罚依据，</p>
- * <p>逐项违法事实与裁量情节、拟处罚内容与救济途径、执法人员与当事人签收栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/164_penalty_notice_receipt.pdf}。</p>
+ * 行政处罚告知书 / 罚款缴款回执 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz164PenaltyNoticeReceipt {
 

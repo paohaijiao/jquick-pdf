@@ -27,18 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 108：定额发票 / 通用机打发票（finance 领域第 9 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/finance/108_fixed_amount_invoice.xml} 中。</p>
- *
- * <p>对标定额发票票样：面值、领用份数、起止号码、金额小计，以及通用机打发票的税控信息。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/108_fixed_amount_invoice.pdf}。</p>
+ * 定额发票 / 通用机打发票 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz108FixedAmountInvoice {
 

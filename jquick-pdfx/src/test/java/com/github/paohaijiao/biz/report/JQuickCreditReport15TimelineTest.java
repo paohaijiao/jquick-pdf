@@ -32,13 +32,9 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * 统一信用报告 —— 风格 15：时间线（棕褐）
- *
- * <p>以 {@code report/credit_report_15_timeline.xml} 为模板，把时间线渲染成 SVG 后
- * 绑定到模板中的 {@code ${svg}} 占位符，输出到 {@code D:\test\creditreport\15_timeline.pdf}。</p>
+ * 统一信用报告：时间线（棕褐）。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickCreditReport15TimelineTest {
 
@@ -49,10 +45,14 @@ public class JQuickCreditReport15TimelineTest {
         JTimeLineData data = new JTimeLineData();
         List<JTimeLineData.FlowNode> nodes = new ArrayList<>();
         nodes.add(new JTimeLineData.FlowNode("2018年", "企业成立|注册资本1000万元", new Color(78, 52, 46), new Color(78, 52, 46)));
-        nodes.add(new JTimeLineData.FlowNode("2020年", "首轮融资|营收突破8000万元", new Color(109, 76, 65), new Color(109, 76, 65)));
-        nodes.add(new JTimeLineData.FlowNode("2021年", "高新技术企业认定|研发投入占比12%", new Color(141, 110, 99), new Color(141, 110, 99)));
-        nodes.add(new JTimeLineData.FlowNode("2022年", "专精特新小巨人|客户续约率92%", new Color(161, 136, 127), new Color(161, 136, 127)));
-        nodes.add(new JTimeLineData.FlowNode("2023年", "信用评级AAA|营收25680万元", new Color(188, 170, 164), new Color(188, 170, 164)));
+        nodes.add(new JTimeLineData.FlowNode("2020年", "首轮融资|营收突破8000万元",
+                new Color(109, 76, 65), new Color(109, 76, 65)));
+        nodes.add(new JTimeLineData.FlowNode("2021年", "高新技术企业认定|研发投入占比12%",
+                new Color(141, 110, 99), new Color(141, 110, 99)));
+        nodes.add(new JTimeLineData.FlowNode("2022年", "专精特新小巨人|客户续约率92%",
+                new Color(161, 136, 127), new Color(161, 136, 127)));
+        nodes.add(new JTimeLineData.FlowNode("2023年", "信用评级AAA|营收25680万元",
+                new Color(188, 170, 164), new Color(188, 170, 164)));
         data.setNodes(nodes);
         data.setMainTitle("CREDIT MILESTONE TIMELINE");
         data.setSubtitle("2018-2023 信用建设关键里程碑");
@@ -73,7 +73,6 @@ public class JQuickCreditReport15TimelineTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "creditreport/15_timeline.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局：图表与其右侧的指标说明面板在宽度允许时并排，而不是换行堆叠。
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

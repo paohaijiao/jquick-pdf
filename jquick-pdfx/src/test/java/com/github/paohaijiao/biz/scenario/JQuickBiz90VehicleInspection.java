@@ -29,16 +29,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 场景 90：车辆检测报告（模板文件 + bind 数据注入版）。
- *
- * <p>本类不定义任何实体类，全部数据通过 {@link JQuickPdfFactory#bindAll(Map)} 注入；
- * 版式全部落在模板文件 {@code report/biz/90_vehicle_inspection.xml} 中。</p>
- *
- * <p>产物：PDF {@code D:/test/pdf/90_vehicle_inspection.pdf}；
- * 检测专用章 {@code D:/test/image/90_seal.png}。</p>
+ * 车辆检测报告 场景。
  *
  * @author Martin
- * @version 2.0.0
  */
 public class JQuickBiz90VehicleInspection {
 

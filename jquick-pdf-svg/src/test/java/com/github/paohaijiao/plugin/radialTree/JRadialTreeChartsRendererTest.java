@@ -40,13 +40,9 @@ import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertTrue;
 
 /**
- * packageName com.github.paohaijiao.plugin.radialTree
+ * 径向树图渲染测试。
  *
  * @author Martin
- * @version 1.0.0
- * @classname JRadialTreeChartsRendererTest
- * @date 2026/11/8
- * @description Radial tree rendering and SVG replay tests, all output goes to D:/test/radialtree.
  */
 public class JRadialTreeChartsRendererTest {
 

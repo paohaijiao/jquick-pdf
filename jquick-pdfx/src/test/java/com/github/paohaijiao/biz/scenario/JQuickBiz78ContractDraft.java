@@ -31,19 +31,9 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * 场景 78：合同协议初稿 PDF（模板文件 + bind 数据注入版，长文档自动分页、条款分段、末页双方公章位）。
- *
- * <p>本类不定义任何实体类，全部数据通过 {@link JQuickPdfFactory#bindAll(Map)}
- * 以 key-value 形式注入；版式全部落在模板文件
- * {@code report/biz/78_contract_draft.xml} 中。</p>
- *
- * <p>条款正文按 \n 分段，逐段 bind 为 clauseN_p1~p3（模板为每条预留 3 个段落占位符，
- * 不足的段落绑空串）。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/78_contract_draft.pdf}。</p>
+ * 合同协议初稿 PDF 场景。
  *
  * @author Martin
- * @version 2.0.0
  */
 public class JQuickBiz78ContractDraft {
 
@@ -63,7 +53,7 @@ public class JQuickBiz78ContractDraft {
 
         Map<String, Object> data = new LinkedHashMap<String, Object>();
         data.put("contractNo", "HT-2026-0918");
-        data.put("title", "P D F 报 表 引 擎 采 购 合 同");
+        data.put("title", "PDF报表引擎采购合同");
         data.put("partyALine1", "××城市商业银行股份有限公司　　法定代表人：周敏");
         data.put("partyALine2", "地址：××市浦东新区××路 88 号　　联系人：李伟");
         data.put("partyBLine1", "××数字科技有限公司　　法定代表人：陈立");

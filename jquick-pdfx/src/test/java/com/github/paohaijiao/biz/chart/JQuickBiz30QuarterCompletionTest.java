@@ -32,20 +32,9 @@ import java.io.IOException;
 import java.util.Arrays;
 
 /**
- * 业务场景 Demo 30：季度指标完成度对比（企业运营）
- *
- * <p>业务场景：企业运营管理部按季度对比「计划目标」与「实际完成」的营业收入，
- * 用于观察季度指标完成度与经营节奏。</p>
- * <p>实际图表类型：{@link JChartType#AREA} 区域图（计划值与实际完成值的区域对比）。</p>
- *
- * <p>模板：{@code report/biz/30_quarter_completion.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\30_quarter_completion.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 380pt（宽 × 高）的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，因此宽度被页面自动收窄时高度会按原比例同步缩放，不会纵向拉伸变形。</p>
+ * 季度完成度：计划与实际营收区域图对比。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz30QuarterCompletionTest {
 
@@ -78,7 +67,6 @@ public class JQuickBiz30QuarterCompletionTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/30_quarter_completion.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

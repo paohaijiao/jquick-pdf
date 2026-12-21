@@ -26,19 +26,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 165：企业资质申报 / 资质审核回执（gov 领域第 11 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/gov/165_qualification_review_receipt.xml} 中。</p>
- *
- * <p>企业资质申报 / 审核回执：资质类别与等级、现有与申报等级，</p>
- * <p>逐项考核指标（标准要求与实际情况）、审核结论与审核机关签章栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/165_qualification_review_receipt.pdf}。</p>
+ * 企业资质申报 / 资质审核回执 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz165QualificationReviewReceipt {
 

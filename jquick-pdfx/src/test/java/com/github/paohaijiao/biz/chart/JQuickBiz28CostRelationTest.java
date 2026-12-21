@@ -35,22 +35,9 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * 业务场景 Demo 28：部门成本构成与流向图（集团成本管控）
- *
- * <p>业务场景：集团财务共享中心展示「一级成本中心 → 二级责任部门 → 成本归集终点」的成本构成与流向，
- * 用于成本管控专题会定位成本增量的责任归属。</p>
- * <p>实际图表类型：{@link JChartType#RELATION} 关系图。<b>说明：jquick-pdf 暂无桑基图渲染器，
- * 本 Demo 以关系图（节点 + 有向连线）替代桑基图表达成本流向，故模板图注中标注为「桑基图替代视图」。</b></p>
- *
- * <p>模板：{@code report/biz/28_cost_relation.xml}；关系图以 SVG 文本形式绑定到模板的 {@code ${svg}} 占位符，
- * 输出到 {@code D:\test\biz\28_cost_relation.pdf}。</p>
- *
- * <p>图表尺寸说明：关系图按渲染器默认画布 800pt × 600pt（宽 × 高）绘制，共 11 个节点（三列：成本中心 / 责任部门 /
- * 归集终点），每个节点固定写入 x/y 坐标（取值 180~800）以避免力导向随机分布导致的重叠与布局漂移；
- * 模板中 {@code <svg>} 只声明宽度、不声明高度，宽度被页面自动收窄时高度按原比例同步缩放，不会纵向拉伸变形。</p>
+ * 成本构成与流向：三级成本中心关系图。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz28CostRelationTest {
 
@@ -117,7 +104,6 @@ public class JQuickBiz28CostRelationTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/28_cost_relation.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

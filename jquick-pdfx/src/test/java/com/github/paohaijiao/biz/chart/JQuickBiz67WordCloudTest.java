@@ -32,20 +32,9 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * 业务场景 Demo 67：产品用户评价关键词词云（用户研究）
- *
- * <p>业务场景：用户研究部门对 50,000 条用户评价进行 NLP 分词统计，
- * 以词云图展示高频关键词，字体越大代表出现频次越高。</p>
- * <p>实际图表类型：{@link JChartType#WORDCLOUD} 词云图。</p>
- *
- * <p>模板：{@code report/biz/67_wordcloud.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\67_wordcloud.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 380pt 的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，宽度被页面自动收窄时高度会按原比例同步缩放。</p>
+ * 用户评价关键词词云。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz67WordCloudTest {
 

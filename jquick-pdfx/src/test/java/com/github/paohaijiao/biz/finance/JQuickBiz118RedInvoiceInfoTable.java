@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 118：红字增值税发票信息表（finance 领域第 19 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/finance/118_red_invoice_info_table.xml} 中。</p>
- *
- * <p>红字发票信息表：蓝字发票代码号码与开票日期、申请方与申请原因、</p>
- * <p>逐行红冲数量与负数金额税额、红冲合计与税务机关受理栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/118_red_invoice_info_table.pdf}。</p>
+ * 红字增值税发票信息表 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz118RedInvoiceInfoTable {
 

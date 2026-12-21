@@ -36,11 +36,9 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * packageName com.github.paohaijiao.ele
+ * 树图渲染示例。
  *
  * @author Martin
- * @version 1.0.0
- * @since 2025/11/4
  */
 public class JQuickTreeTest {
     public static final String path = JQuickConstant.path;

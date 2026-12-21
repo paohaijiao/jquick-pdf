@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 135：出口退税申报单 / 退税回执单（customs 领域第 11 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/customs/135_export_tax_refund.xml} 中。</p>
- *
- * <p>出口退税申报单：退税所属期与报关单号、逐项出口销售额与折人民币金额、</p>
- * <p>征退税率与应退税额合计、退税机关受理栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/135_export_tax_refund.pdf}。</p>
+ * 出口退税申报单 / 退税回执单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz135ExportTaxRefund {
 

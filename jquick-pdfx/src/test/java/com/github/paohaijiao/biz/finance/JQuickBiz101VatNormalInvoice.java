@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 101：增值税普通发票（finance 领域第 2 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/finance/101_vat_normal_invoice.xml} 中。</p>
- *
- * <p>票面要素：发票代码 / 号码、开票日期、校验码、购销双方名称与纳税人识别号、</p>
- * <p>货物或应税劳务明细（规格、单位、数量、单价、金额、税率、税额）、合计与价税合计。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/101_vat_normal_invoice.pdf}。</p>
+ * 增值税普通发票 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz101VatNormalInvoice {
 

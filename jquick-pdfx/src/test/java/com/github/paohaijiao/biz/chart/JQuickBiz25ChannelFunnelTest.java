@@ -32,20 +32,9 @@ import java.util.Arrays;
 import java.util.Collections;
 
 /**
- * 业务场景 Demo 25：渠道来源漏斗转化（信用平台 / 用户增长）
- *
- * <p>业务场景：信用平台统计广告投放、搜索引擎、渠道合作、老客推荐四类注册渠道的新增注册量，
- * 以漏斗形态对比各渠道获客贡献，用于投放预算分配，主色采用暖调深橙 #BF360C。</p>
- * <p>实际图表类型：{@link JChartType#Funnel} 漏斗图（展示各渠道新增注册量的递减分布）。</p>
- *
- * <p>模板：{@code report/biz/25_channel_funnel.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\25_channel_funnel.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 400pt（宽 × 高）的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，因此宽度被页面自动收窄时高度会按原比例同步缩放，不会纵向拉伸变形。</p>
+ * 渠道转化漏斗：四类注册渠道获客对比。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz25ChannelFunnelTest {
 
@@ -72,7 +61,6 @@ public class JQuickBiz25ChannelFunnelTest {
                                         new DataItem("渠道合作", 5400),
                                         new DataItem("老客推荐", 3100)
                                 ))))
-                // 与主色 #BF360C 同色系的低饱和棕色渐变，避免高饱和跳色
                 .colors(
                         new Color(140, 62, 44),
                         new Color(166, 84, 58),
@@ -90,7 +78,6 @@ public class JQuickBiz25ChannelFunnelTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/25_channel_funnel.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

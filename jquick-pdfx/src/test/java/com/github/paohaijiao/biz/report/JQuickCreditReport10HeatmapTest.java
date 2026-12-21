@@ -30,13 +30,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * 统一信用报告 —— 风格 10：热力图（深紫）
- *
- * <p>以 {@code report/credit_report_10_heatmap.xml} 为模板，把热力图渲染成 SVG 后
- * 绑定到模板中的 {@code ${svg}} 占位符，输出到 {@code D:\test\creditreport\10_heatmap.pdf}。</p>
+ * 统一信用报告：热力图（深紫）。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickCreditReport10HeatmapTest {
 
@@ -69,7 +65,6 @@ public class JQuickCreditReport10HeatmapTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "creditreport/10_heatmap.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局：图表与其右侧的指标说明面板在宽度允许时并排，而不是换行堆叠。
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

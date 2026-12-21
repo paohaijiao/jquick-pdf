@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 160：项目立项批复 / 可行性研究报告评审意见书（gov 领域第 6 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/gov/160_project_approval_opinion.xml} 中。</p>
- *
- * <p>项目立项批复 / 可研评审意见书：项目代码与建设地点、总投资与建设期，</p>
- * <p>投资构成逐项评审意见、批复意见与有效期、批复机关签章栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/160_project_approval_opinion.pdf}。</p>
+ * 项目立项批复 / 可行性研究报告评审意见书 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz160ProjectApprovalOpinion {
 

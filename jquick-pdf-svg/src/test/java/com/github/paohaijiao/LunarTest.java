@@ -23,14 +23,9 @@ import java.io.IOException;
 import java.util.ArrayList;
 
 /**
- * @ClassName BarCharTest
- * @Description: Description
- * @Author: gou
- * @CreateDate: 2025/6/13 6:52
- * @UpdateUser: UpdateUser
- * @UpdateDate: 2025/6/13 6:52
- * @UpdateRemark:
- * @Version: 1.0
+ * 农历图渲染示例。
+ *
+ * @author gou
  */
 public class LunarTest {
     private static java.util.List<LunarCalendarOption.DayData> createDefaultDayData() {

@@ -32,21 +32,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * 检验报告 Demo 50：产品质量检验报告（质检机构场景）
- *
- * <p>业务场景：质检机构出具委托检验报告，记录样品信息、各检验项目的技术要求与实测结果，
- * 给出单项判定与整份报告的最终结论。</p>
- *
- * <p>版式：页头左标题区 + 右编号信息盒；样品信息四列表；检验项目五列表；
- * 实测值与标准限值对比柱状图；整块绿底大字判定结论；三栏签字区 + 声明小字。</p>
- *
- * <p>图表说明：使用 {@link JChartType#BAR} 分组柱状图对比「标准限值 / 实测值」，
- * 使判定结论有可核对的数据支撑；模板中 {@code <svg>} 只声明宽度，高度按原比例自动缩放。</p>
- *
- * <p>模板：{@code report/biz/50_inspection_report.xml}，输出：{@code D:\test\biz\50_inspection_report.pdf}。</p>
+ * 质量检验报告版式：检验项目与判定结论。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz50InspectionReportTest {
 
@@ -76,7 +64,6 @@ public class JQuickBiz50InspectionReportTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/50_inspection_report.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（页头双栏、图表居中、三栏签字区）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

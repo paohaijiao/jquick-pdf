@@ -33,16 +33,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 场景 97：健康体检报告 PDF（图文混排 + SVG 趋势图 + 检查项表格跨页 + 体检中心章）。
- *
- * <p>本类不定义任何业务实体类，全部数据通过 {@link JQuickPdfFactory#bindAll(Map)}
- * 以 key-value 形式注入；版式全部落在模板文件
- * {@code report/biz/97_health_checkup.xml} 中（检查明细 41 行逐格占位）。</p>
- *
- * <p>产物目录约定：PDF 输出 {@code D:/test/pdf/}，印章 / 签名图片输出 {@code D:/test/image/}。</p>
+ * 健康体检报告 PDF 场景。
  *
  * @author Martin
- * @version 2.0.0
  */
 public class JQuickBiz97HealthCheckup {
 

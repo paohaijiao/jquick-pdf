@@ -24,11 +24,9 @@ import java.io.IOException;
 import java.util.Arrays;
 
 /**
- * packageName com.github.paohaijiao
+ * 多重柱状图渲染示例。
  *
  * @author Martin
- * @version 1.0.0
- * @since 2026/4/18
  */
 public class MutipleBarChartTest {
     @Test

@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 154：保理业务应收账款清单 / 债权转让凭证（bank 领域第 15 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/bank/154_factoring_receivable_list.xml} 中。</p>
- *
- * <p>保理业务应收账款清单 / 债权转让凭证：保理类型与基础合同、</p>
- * <p>逐笔应收账款（发票号、债务人、金额、到期日、融资金额）、融资款计算与三方签章栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/154_factoring_receivable_list.pdf}。</p>
+ * 保理业务应收账款清单 / 债权转让凭证 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz154FactoringReceivableList {
 

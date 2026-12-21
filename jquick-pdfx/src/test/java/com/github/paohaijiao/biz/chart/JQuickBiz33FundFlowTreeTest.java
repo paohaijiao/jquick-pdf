@@ -32,20 +32,9 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * 业务场景 Demo 33：资金流向树图表（集团资金管理）
- *
- * <p>业务场景：集团资金管理中心展示「集团总部 → 各业务板块 → 各项目公司」三级资金流向层级结构，
- * 用于投融资决策委员会分析资金沉淀与周转效率。</p>
- * <p>实际图表类型：{@link JChartType#Tree} 树图（层级水平布局，展示资金归集与下拨的父子层级）。</p>
- *
- * <p>模板：{@code report/biz/33_fund_flow_tree.xml}；树图以 SVG 文本形式绑定到模板的 {@code ${svg}} 占位符，
- * 输出到 {@code D:\test\biz\33_fund_flow_tree.pdf}。</p>
- *
- * <p>图表尺寸说明：树图渲染器画布固定 1000pt × 800pt（宽 × 高），节点总数控制在 12 个（1 个一级 + 3 个二级 + 8 个三级）
- * 以避免拥挤；模板中 {@code <svg>} 只声明宽度、不声明高度，宽度被页面自动收窄时高度按原比例同步缩放，不会纵向拉伸变形。</p>
+ * 资金流向：集团到项目公司三级层级树图。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz33FundFlowTreeTest {
 
@@ -104,7 +93,6 @@ public class JQuickBiz33FundFlowTreeTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/33_fund_flow_tree.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

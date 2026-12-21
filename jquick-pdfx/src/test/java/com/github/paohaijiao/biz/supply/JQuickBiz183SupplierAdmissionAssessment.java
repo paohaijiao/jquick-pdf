@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 183：供应商准入资料 / 履约考核清单（supply 领域第 4 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/supply/183_supplier_admission_assessment.xml} 中。</p>
- *
- * <p>供应商准入资料 / 履约考核清单：准入类别与供应品类、考核方式与期间，</p>
- * <p>六维考核指标（目标值、实际值、得分、等级）与合计得分、考核结论与三方签字栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/183_supplier_admission_assessment.pdf}。</p>
+ * 供应商准入资料 / 履约考核清单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz183SupplierAdmissionAssessment {
 

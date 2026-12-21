@@ -26,19 +26,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 175：出院小结 / 疾病诊断证明书（medical 领域第 6 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/medical/175_discharge_summary_certificate.xml} 中。</p>
- *
- * <p>出院小结 / 疾病诊断证明书：入出院日期与诊断、手术操作名称、出院时情况，</p>
- * <p>住院期间主要诊疗与用药明细、出院医嘱与主治医师 / 科主任签字栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/175_discharge_summary_certificate.pdf}。</p>
+ * 出院小结 / 疾病诊断证明书 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz175DischargeSummaryCertificate {
 

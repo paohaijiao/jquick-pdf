@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 117：发票销货清单 / 开票明细清单（finance 领域第 18 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/finance/117_invoice_sales_list.xml} 中。</p>
- *
- * <p>发票销货清单：对应发票代码号码、购销双方信息、逐行货物明细与金额合计，</p>
- * <p>含其中税额拆分与销货单位签章占位。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/117_invoice_sales_list.pdf}。</p>
+ * 发票销货清单 / 开票明细清单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz117InvoiceSalesList {
 

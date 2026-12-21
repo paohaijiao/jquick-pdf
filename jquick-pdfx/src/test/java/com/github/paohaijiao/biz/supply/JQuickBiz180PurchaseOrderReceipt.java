@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 180：采购订单 / 送货单 / 入库验收单（supply 领域第 1 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/supply/180_purchase_order_receipt.xml} 中。</p>
- *
- * <p>采购订单 / 送货单 / 入库验收单：订单号与供应商、送货与收货仓库信息，</p>
- * <p>逐项物料（编码、订单数、实收数、单价）与金额合计、数量差异核对与三方签字栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/180_purchase_order_receipt.pdf}。</p>
+ * 采购订单 / 送货单 / 入库验收单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz180PurchaseOrderReceipt {
 

@@ -26,19 +26,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 156：行政审批申请表 / 准予行政许可决定书（gov 领域第 2 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/gov/156_admin_approval_decision.xml} 中。</p>
- *
- * <p>行政审批申请表 / 准予行政许可决定书：决定书文号与许可机关、申请事项与审查结论，</p>
- * <p>逐项许可事项与有效期、决定内容与救济途径、许可机关签章栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/156_admin_approval_decision.pdf}。</p>
+ * 行政审批申请表 / 准予行政许可决定书 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz156AdminApprovalDecision {
 

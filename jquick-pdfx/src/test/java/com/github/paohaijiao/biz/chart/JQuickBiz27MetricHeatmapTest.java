@@ -30,20 +30,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * 业务场景 Demo 27：企业运营业务指标热力矩阵（企业运营）
- *
- * <p>业务场景：企业运营管理系统按"业务线 × 月份"汇总营业收入，通过颜色深浅识别各业务线的
- * 淡旺季规律，为资源投放与营销排期提供依据。</p>
- * <p>实际图表类型：{@link JChartType#HEATMAP} 热力图（矩阵单元格颜色越深表示营收越高）。</p>
- *
- * <p>模板：{@code report/biz/27_metric_heatmap.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\27_metric_heatmap.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 400pt（宽 × 高）的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，因此宽度被页面自动收窄时高度会按原比例同步缩放，不会纵向拉伸变形。</p>
+ * 运营指标热力矩阵：业务线与月份营收热力图。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz27MetricHeatmapTest {
 
@@ -78,7 +67,6 @@ public class JQuickBiz27MetricHeatmapTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/27_metric_heatmap.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

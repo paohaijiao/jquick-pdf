@@ -26,19 +26,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 142：现金支票 / 转账支票（bank 领域第 3 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/bank/142_bank_check.xml} 中。</p>
- *
- * <p>现金支票 / 转账支票：支票号码与类型、付款银行与出票人账号、</p>
- * <p>收款人与大小写金额、用途与背书记录、出票人预留印鉴栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/142_bank_check.pdf}。</p>
+ * 现金支票 / 转账支票 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz142BankCheck {
 

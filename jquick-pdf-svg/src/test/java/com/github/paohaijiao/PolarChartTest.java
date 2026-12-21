@@ -21,11 +21,9 @@ import org.junit.Test;
 import java.io.IOException;
 
 /**
- * packageName com.github.paohaijiao
+ * 极坐标图渲染示例。
  *
  * @author Martin
- * @version 1.0.0
- * @since 2026/4/18
  */
 public class PolarChartTest {
     @Test

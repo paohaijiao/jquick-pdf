@@ -31,20 +31,9 @@ import java.io.IOException;
 import java.util.Arrays;
 
 /**
- * 业务场景 Demo 38：多维度 KPI 双雷达对比（企业绩效管理）
- *
- * <p>业务场景：企业绩效管理部门从营收增长、成本控制、交付及时率、质量合格率、客户满意度五个维度，
- * 对比本期（2024年）与去年同期（2023年）的 KPI 得分，用于年度绩效复盘。</p>
- * <p>实际图表类型：{@link JChartType#DoubleRadar} 双雷达图，左侧为本期、右侧为去年同期，两个雷达并列展示。</p>
- *
- * <p>模板：{@code report/biz/38_kpi_double_radar.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\38_kpi_double_radar.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt 宽的横版比例设计；模板中 {@code <svg>} 只声明宽度、不声明高度，
- * 宽度被页面自动收窄时高度会按原比例同步缩放，不会纵向拉伸变形。</p>
+ * KPI 双雷达：本期与去年同期五维对比。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz38KpiDoubleRadarTest {
 
@@ -92,7 +81,6 @@ public class JQuickBiz38KpiDoubleRadarTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/38_kpi_double_radar.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

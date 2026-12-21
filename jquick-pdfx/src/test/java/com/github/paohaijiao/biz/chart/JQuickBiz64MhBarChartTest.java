@@ -31,20 +31,9 @@ import java.io.IOException;
 import java.util.Arrays;
 
 /**
- * 业务场景 Demo 64：各产品线年度预算与实际支出对比（财务管理）
- *
- * <p>业务场景：财务管理部门对各产品线的预算、实际支出、偏差率进行横向分组对比，
- * 便于快速识别预算执行偏差。</p>
- * <p>实际图表类型：{@link JChartType#MutipleHorizontalBar} 多重横向柱状图。</p>
- *
- * <p>模板：{@code report/biz/64_mhBarChart.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\64_mhBarChart.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt 宽的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，宽度被页面自动收窄时高度会按原比例同步缩放。</p>
+ * 预算与实际支出：产品线横向分组柱状对比。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz64MhBarChartTest {
 

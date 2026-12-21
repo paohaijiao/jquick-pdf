@@ -31,11 +31,9 @@ import java.io.IOException;
 import java.util.List;
 
 /**
- * packageName com.github.paohaijiao.ele
+ * 时间线图渲染示例。
  *
  * @author Martin
- * @version 1.0.0
- * @since 2025/11/4
  */
 public class JQuickTimeLineTest {
 
@@ -48,7 +46,8 @@ public class JQuickTimeLineTest {
         graphContainer.setType(JChartType.TimeLine);
         JTimeLineData data = new JTimeLineData();
         List<JTimeLineData.FlowNode> nodes = new java.util.ArrayList<>();
-        nodes.add(new JTimeLineData.FlowNode("项目启动", "•团队组建与立项|•市场调研完成|•战略规划制定", new Color(31, 78, 121), new Color(31, 78, 121)));
+        nodes.add(new JTimeLineData.FlowNode("项目启动", "•团队组建与立项|•市场调研完成|•战略规划制定",
+                new Color(31, 78, 121), new Color(31, 78, 121)));
         nodes.add(new JTimeLineData.FlowNode("1000", "500", new Color(68, 114, 196), new Color(68, 114, 196)));
         nodes.add(new JTimeLineData.FlowNode("500", "里程碑达成", new Color(112, 173, 71), new Color(112, 173, 71)));
         nodes.add(new JTimeLineData.FlowNode("150%", "100%增长", new Color(237, 125, 49), new Color(237, 125, 49)));

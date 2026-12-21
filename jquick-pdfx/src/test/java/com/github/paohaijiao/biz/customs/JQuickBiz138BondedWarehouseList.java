@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 138：保税仓出入库清单 / 中转货物清单（customs 领域第 14 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/customs/138_bonded_warehouse_list.xml} 中。</p>
- *
- * <p>保税仓出入库清单 / 中转货物清单：E 账册编号与库位区间、作业类型，</p>
- * <p>逐项商品数量金额与在库状态、库存金额合计与三方签字栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/138_bonded_warehouse_list.pdf}。</p>
+ * 保税仓出入库清单 / 中转货物清单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz138BondedWarehouseList {
 

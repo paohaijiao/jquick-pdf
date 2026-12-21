@@ -26,19 +26,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 166：联合奖惩清单 / 失信修复受理单（gov 领域第 12 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/gov/166_credit_repair_receipt.xml} 中。</p>
- *
- * <p>联合奖惩清单 / 失信修复受理单：失信行为类别与认定文号、履行情况，</p>
- * <p>逐项联合奖惩措施与执行状态、受理结论与办理时限、受理机关签章栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/166_credit_repair_receipt.pdf}。</p>
+ * 联合奖惩清单 / 失信修复受理单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz166CreditRepairReceipt {
 

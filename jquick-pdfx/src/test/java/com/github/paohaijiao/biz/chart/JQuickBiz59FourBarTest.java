@@ -31,20 +31,9 @@ import java.io.IOException;
 import java.util.Arrays;
 
 /**
- * 业务场景 Demo 59：分区域季度销售四系列对比（销售运营）
- *
- * <p>业务场景：销售运营部门对比华东、华北、华南、西部四大区域在 2024 年四季度
- * 各月的销售额，采用四系列分组柱状图并列展示。</p>
- * <p>实际图表类型：{@link JChartType#MultipleBar} 多系列分组柱状图。</p>
- *
- * <p>模板：{@code report/biz/59_fourBar.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\59_fourBar.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt 宽的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，宽度被页面自动收窄时高度会按原比例同步缩放。</p>
+ * 分区域季度销售：四区域四系列分组柱状对比。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz59FourBarTest {
 

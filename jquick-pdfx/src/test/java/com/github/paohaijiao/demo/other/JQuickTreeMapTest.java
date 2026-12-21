@@ -38,11 +38,9 @@ import java.util.HashMap;
 import java.util.Map;
 
 /**
- * packageName com.github.paohaijiao.ele
+ * 矩形树图渲染示例。
  *
  * @author Martin
- * @version 1.0.0
- * @since 2025/11/4
  */
 public class JQuickTreeMapTest {
 

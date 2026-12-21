@@ -27,19 +27,9 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * 场景 76：审批归档报告 PDF（模板文件 + bind 数据注入版，多页、流程记录跨页带表头、页眉放审批单号）。
- *
- * <p>本类不定义任何实体类，全部数据通过 {@link JQuickPdfFactory#bindAll(Map)}
- * 以 key-value 形式注入；版式全部落在模板文件
- * {@code report/biz/76_approval_archive.xml} 中。</p>
- *
- * <p>业务字段：审批单号、申请人、申请时间、审批流程记录（审批人 / 审批节点 / 审批结果 / 审批意见）、
- * 申请内容、附件说明。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/76_approval_archive.pdf}。</p>
+ * 审批归档报告 PDF 场景。
  *
  * @author Martin
- * @version 2.0.0
  */
 public class JQuickBiz76ApprovalArchive {
 

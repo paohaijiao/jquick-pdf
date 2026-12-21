@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 116：差旅报销清单 / 费用明细清单（finance 领域第 17 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/finance/116_travel_expense_list.xml} 中。</p>
- *
- * <p>差旅报销清单：出差期间、出差人与随行人员、出差事由、逐日逐项费用明细，</p>
- * <p>差旅费用合计大小写与审批签字栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/116_travel_expense_list.pdf}。</p>
+ * 差旅报销清单 / 费用明细清单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz116TravelExpenseList {
 

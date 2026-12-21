@@ -32,20 +32,9 @@ import java.util.Arrays;
 import java.util.List;
 
 /**
- * 业务场景 Demo 32：合同签订趋势（企业法务与合同管理）
- *
- * <p>业务场景：企业合同管理系统按月统计签订合同数与平均履约率，柱表示月度签订量、
- * 线表示履约质量，用于法务风险管控与经营例会汇报，主色采用墨绿 #1B5E20。</p>
- * <p>实际图表类型：{@link JChartType#LineBar} 折线柱状混合图（双 Y 轴：左轴合同份数、右轴履约率百分比）。</p>
- *
- * <p>模板：{@code report/biz/32_contract_linebar.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\32_contract_linebar.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 380pt（宽 × 高）的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，因此宽度被页面自动收窄时高度会按原比例同步缩放，不会纵向拉伸变形。</p>
+ * 合同签订趋势：签订量与履约率折线柱混合图。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz32ContractLineBarTest {
 
@@ -55,7 +44,8 @@ public class JQuickBiz32ContractLineBarTest {
     public void biz32ContractLineBar() throws IOException {
         List<String> months = Arrays.asList("1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月");
         // 柱：月度签订合同数（份）
-        List<Double> bars = Arrays.asList(186.0, 152.0, 205.0, 228.0, 216.0, 241.0, 258.0, 236.0, 265.0, 289.0, 302.0, 328.0);
+        List<Double> bars = Arrays.asList(186.0, 152.0, 205.0, 228.0, 216.0, 241.0,
+                258.0, 236.0, 265.0, 289.0, 302.0, 328.0);
         // 线：平均履约率（%）
         List<Double> lines = Arrays.asList(82.6, 79.8, 83.1, 84.7, 85.9, 87.4, 88.6, 87.8, 90.2, 91.5, 93.3, 95.2);
         JComboLineBarChartData chartData = JComboLineBarChartData.builder()
@@ -82,7 +72,6 @@ public class JQuickBiz32ContractLineBarTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/32_contract_linebar.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

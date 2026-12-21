@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 129：装箱单 / 舱单（PACKING LIST & MANIFEST）（customs 领域第 5 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/customs/129_packing_list_manifest.xml} 中。</p>
- *
- * <p>装箱单 / 舱单：船名航次与提单号、发货人与收货人、逐箱明细（净重 / 毛重 / 尺码），</p>
- * <p>合计件数与体积、发货人签章栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/129_packing_list_manifest.pdf}。</p>
+ * 装箱单 / 舱单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz129PackingListManifest {
 

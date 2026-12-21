@@ -29,16 +29,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 场景 82：银行资信证明 PDF（标准银行制式公文，单页，右下角银行公章）。
- *
- * <p>本类不定义任何实体类，全部数据通过 {@link JQuickPdfFactory#bindAll(Map)}
- * 以 key-value 形式注入；版式全部落在模板文件
- * {@code report/biz/82_credit_certificate.xml} 中。</p>
- *
- * <p>产物目录约定：PDF 输出 {@code D:/test/pdf/}，印章图片输出 {@code D:/test/image/}。</p>
+ * 银行资信证明 PDF 场景。
  *
  * @author Martin
- * @version 2.0.0
  */
 public class JQuickBiz82CreditCertificate {
 

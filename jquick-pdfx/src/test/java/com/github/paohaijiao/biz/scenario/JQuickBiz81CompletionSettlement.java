@@ -31,16 +31,9 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * 场景 81：工程竣工结算书 PDF（多页长文档、骑缝章、页眉项目名、明细跨页）。
- *
- * <p>本类不定义任何实体类，全部数据通过 {@link JQuickPdfFactory#bindAll(Map)}
- * 以 key-value 形式注入；版式全部落在模板文件
- * {@code report/biz/81_completion_settlement.xml} 中（明细 17 行、变更 4 行逐格占位）。</p>
- *
- * <p>产物目录约定：PDF 输出 {@code D:/test/pdf/}，印章 / 骑缝章图片输出 {@code D:/test/image/}。</p>
+ * 工程竣工结算书 PDF 场景。
  *
  * @author Martin
- * @version 2.0.0
  */
 public class JQuickBiz81CompletionSettlement {
 

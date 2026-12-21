@@ -27,19 +27,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 125：中华人民共和国海关进口货物报关单（customs 领域第 1 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/customs/125_customs_declaration.xml} 中。</p>
- *
- * <p>对标海关进出口货物报关单票样：海关编号、境内收货人 / 境外发货人、</p>
- * <p>运输方式与贸易方式、商品 HS 编码与成交总价、申报单位签章与海关验讫栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/125_customs_declaration.pdf}。</p>
+ * 中华人民共和国海关进口货物报关单 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz125CustomsDeclaration {
 

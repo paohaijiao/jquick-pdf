@@ -26,19 +26,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 单据 163：中标通知书 / 投标报名回执（gov 领域第 9 项）。
- *
- * <p>本类为独立可运行 Demo：自带 {@code main} 方法、不依赖任何公共工具类或实体类，
- * 数据以 key-value 形式通过 {@link JQuickPdfFactory#bindAll(Map)} 注入，
- * 版式全部落在模板文件 {@code demo/biz/gov/163_bid_win_notice.xml} 中。</p>
- *
- * <p>中标通知书 / 投标报名回执：招标项目与编号、招标方式与中标人、</p>
- * <p>各投标人报价与评审得分排名、中标结果与签约提示、三方签章栏。</p>
- *
- * <p>运行后输出：{@code D:/test/pdf/163_bid_win_notice.pdf}。</p>
+ * 中标通知书 / 投标报名回执 单据版式。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz163BidWinNotice {
 

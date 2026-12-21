@@ -32,20 +32,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * 业务场景 Demo 29：预警事件时序散点分布（应急/监管平台）
- *
- * <p>业务场景：应急/监管平台将当月预警事件按「时间轴（第1~30天）」与「预警等级分值（0-100）」
- * 绘制散点，用于识别预警集中时段与高烈度事件。</p>
- * <p>实际图表类型：{@link JChartType#SCATTER} 散点图（x=天数、y=预警分值）。</p>
- *
- * <p>模板：{@code report/biz/29_warning_scatter.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\29_warning_scatter.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 380pt（宽 × 高）的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，因此宽度被页面自动收窄时高度会按原比例同步缩放，不会纵向拉伸变形。</p>
+ * 预警事件分布：时间×等级散点图。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz29WarningScatterTest {
 
@@ -97,7 +86,6 @@ public class JQuickBiz29WarningScatterTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/29_warning_scatter.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

@@ -36,11 +36,9 @@ import java.util.Arrays;
 import java.util.List;
 
 /**
- * packageName com.github.paohaijiao.ele
+ * 多重横向条形图渲染示例。
  *
  * @author Martin
- * @version 1.0.0
- * @since 2025/11/4
  */
 public class JQuickMutipleHorizontalBarChartTest {
 

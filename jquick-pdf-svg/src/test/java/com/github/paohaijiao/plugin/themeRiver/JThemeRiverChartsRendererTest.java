@@ -31,13 +31,9 @@ import static org.junit.Assert.assertEquals;
 import static org.junit.Assert.assertTrue;
 
 /**
- * packageName com.github.paohaijiao.plugin.themeRiver
+ * 主题河流图渲染测试。
  *
  * @author Martin
- * @version 1.0.0
- * @classname JThemeRiverChartsRendererTest
- * @date 2026/11/8
- * @description Theme river rendering tests, all output goes to D:/test/themeriver.
  */
 public class JThemeRiverChartsRendererTest {
 

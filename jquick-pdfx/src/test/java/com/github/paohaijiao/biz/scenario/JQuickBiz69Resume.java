@@ -29,24 +29,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 场景 69：个人简历 PDF（A4 竖版，单栏全宽，模板文件 + bind 数据注入版）。
- *
- * <p>本类不定义任何实体类，全部数据通过 {@link JQuickPdfFactory#bindAll(Map)}
- * 以 key-value 形式注入；版式全部落在模板文件 {@code report/biz/69_resume.xml} 中。</p>
- *
- * <p>版式说明：顶部为深蓝个人信息横条（头像 + 姓名 + 职位 + 联系方式 + 求职意向 +
- * 专业技能），下方为自我评价、工作经历、项目经历（时间轴）与教育经历，全部铺满版心。
- * 采用单栏全宽而非左右两栏：当前渲染引擎中嵌套 {@code div} 的双栏
- * {@code display:flex} 会退化为上下堆叠，导致右半页空白。</p>
- *
- * <p>产物目录约定：</p>
- * <ul>
- *   <li>PDF：{@code D:/test/pdf/69_resume.pdf}</li>
- *   <li>头像：{@code D:/test/image/69_avatar.png}（模板按字面量引用）</li>
- * </ul>
+ * 个人简历 PDF 场景。
  *
  * @author Martin
- * @version 2.2.0
  */
 public class JQuickBiz69Resume {
 

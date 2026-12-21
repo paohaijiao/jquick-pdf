@@ -30,19 +30,9 @@ import java.util.LinkedHashMap;
 import java.util.Map;
 
 /**
- * 场景 95：物资出库单（模板文件 + bind 数据注入版）。
- *
- * <p>本类不定义任何实体类，全部数据通过 {@link JQuickPdfFactory#bindAll(Map)} 注入；
- * 版式全部落在模板文件 {@code report/biz/95_material_outbound.xml} 中。</p>
- *
- * <p>明细 30 行按每页 16 行切块（模板两个表格块 + {@code <areaBreak/>} 分页），
- * 每块末尾「本页小计」行；行数据 bind 为 item{row}_1 ~ item{row}_9。</p>
- *
- * <p>产物：PDF {@code D:/test/pdf/95_material_outbound.pdf}；
- * 出库专用章 {@code D:/test/image/95_seal.png}。</p>
+ * 物资出库单 场景。
  *
  * @author Martin
- * @version 2.0.0
  */
 public class JQuickBiz95MaterialOutbound {
 
