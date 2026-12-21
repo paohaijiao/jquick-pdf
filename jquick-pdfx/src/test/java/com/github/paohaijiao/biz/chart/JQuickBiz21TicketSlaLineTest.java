@@ -33,9 +33,9 @@ import java.util.Arrays;
 import java.util.List;
 
 /**
+ * 工单处理时效：受理/处理/办结/超期时长月度趋势。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz21TicketSlaLineTest {
 
@@ -109,7 +109,6 @@ public class JQuickBiz21TicketSlaLineTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/21_ticket_sla_line.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

@@ -40,9 +40,10 @@ public class JNetworkTopologyGraphTest {
     }
 
     /**
-     * 示例1：数据中心网络拓扑
-     * 展示典型的数据中心三层架构（核心层、汇聚层、接入层）
-     */
+ * 示例1：数据中心网络拓扑。
+ *
+ * @author Martin
+ */
     @Test
     public void generateDataCenterTopology() throws IOException {
         System.out.println("\n=== 生成数据中心网络拓扑 ===");

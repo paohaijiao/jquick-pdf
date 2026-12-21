@@ -32,10 +32,9 @@ import java.util.ArrayList;
 import java.util.List;
 
 /**
- * 业务场景 Demo 20：企业信用等级分布（信用平台）
+ * 企业信用等级分布：环形图。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz20CreditGradeCircleTest {
 
@@ -49,7 +48,6 @@ public class JQuickBiz20CreditGradeCircleTest {
         chartData.setCenterTitle("企业总数");
         chartData.setCenterUnit("户");
         chartData.setFooterText("数据来源：信用信息平台");
-        // 五个信用等级扇形，颜色沿同一主色由深至浅，保持政务/企业系统低饱和风格
         List<JCircleChartData.SectorData> sectors = new ArrayList<>();
         sectors.add(new JCircleChartData.SectorData("AAA", 1280, new Color(31, 78, 121)));
         sectors.add(new JCircleChartData.SectorData("AA", 2460, new Color(62, 107, 157)));
@@ -68,7 +66,6 @@ public class JQuickBiz20CreditGradeCircleTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/20_credit_grade_circle.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

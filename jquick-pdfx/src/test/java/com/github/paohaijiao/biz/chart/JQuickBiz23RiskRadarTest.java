@@ -32,20 +32,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * 业务场景 Demo 23：企业客户风险等级雷达评估（金融/信用平台）
- *
- * <p>业务场景：金融/信用平台对某企业客户做风险等级多维评估，从偿债能力、盈利能力、
- * 经营稳定性、行业景气度、担保充足度、历史履约六个维度打分（满分100），并与上期评分对比。</p>
- * <p>实际图表类型：{@link JChartType#RADAR} 雷达图（双系列：本期评分 / 上期评分）。</p>
- *
- * <p>模板：{@code report/biz/23_risk_radar.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\23_risk_radar.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 380pt（宽 × 高）的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，因此宽度被页面自动收窄时高度会按原比例同步缩放，不会纵向拉伸变形。</p>
+ * 客户风险雷达：本期与上期六维评分对比。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz23RiskRadarTest {
 
@@ -81,7 +70,6 @@ public class JQuickBiz23RiskRadarTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/23_risk_radar.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

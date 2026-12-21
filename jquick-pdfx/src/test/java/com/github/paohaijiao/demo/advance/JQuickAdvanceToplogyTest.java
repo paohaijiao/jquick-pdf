@@ -35,11 +35,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * packageName com.github.paohaijiao.ele
+ * JQuickAdvanceToplogyTest 示例。
  *
  * @author Martin
- * @version 1.0.0
- * @since 2025/11/4
  */
 public class JQuickAdvanceToplogyTest {
 

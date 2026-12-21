@@ -32,19 +32,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * 业务场景 Demo 16：月度营收统计表（企业运营）
- *
- * <p>业务场景：企业运营管理系统按月汇总营业收入与净利润，用于管理层月度经营例会。</p>
- * <p>实际图表类型：{@link JChartType#LINE} 折线图（多重折线，用于观察两项指标的月度走势）。</p>
- *
- * <p>模板：{@code report/biz/16_monthly_revenue.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\16_monthly_revenue.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 380pt（宽 × 高）的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，因此宽度被页面自动收窄时高度会按原比例同步缩放，不会纵向拉伸变形。</p>
+ * 月度营收统计：营业收入与净利润双折线趋势。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz16MonthlyRevenueTest {
 
@@ -59,7 +49,6 @@ public class JQuickBiz16MonthlyRevenueTest {
         xAxis.data("1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月");
         option.xAxis(xAxis);
         option.yAxis(new JValueAxis());
-        // 两条折线分别表示营业收入与净利润，颜色沿用政务/企业系统低饱和主色
         JLine revenue = new JLine();
         revenue.name("营业收入").data(1860, 1720, 2140, 2380, 2260, 2510, 2680, 2540, 2820, 3050, 3180, 3460);
         JLine profit = new JLine();
@@ -74,7 +63,6 @@ public class JQuickBiz16MonthlyRevenueTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/16_monthly_revenue.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

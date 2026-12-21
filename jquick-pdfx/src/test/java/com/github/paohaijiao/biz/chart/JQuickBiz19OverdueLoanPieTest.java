@@ -31,20 +31,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * 业务场景 Demo 19：逾期贷款占比（金融 / 信贷平台）
- *
- * <p>业务场景：信贷平台按贷款五级分类（正常、关注、次级、可疑、损失）统计资产笔数构成，
- * 用于资产质量月度例会与风险预警，主色采用风险主题的低饱和深红 #B71C1C。</p>
- * <p>实际图表类型：{@link JChartType#PIE} 饼图（展示各风险档位的资产占比）。</p>
- *
- * <p>模板：{@code report/biz/19_overdue_loan_pie.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\19_overdue_loan_pie.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 400pt（宽 × 高）的方形比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，因此宽度被页面自动收窄时高度会按原比例同步缩放，不会纵向拉伸变形。</p>
+ * 逾期贷款占比：贷款五级分类饼图。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz19OverdueLoanPieTest {
 
@@ -74,7 +63,6 @@ public class JQuickBiz19OverdueLoanPieTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/19_overdue_loan_pie.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

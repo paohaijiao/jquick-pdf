@@ -32,20 +32,9 @@ import java.io.FileOutputStream;
 import java.io.IOException;
 
 /**
- * 业务场景 Demo 17：项目审批数量趋势（政务/项目监管平台）
- *
- * <p>业务场景：项目监管平台按月统计「受理 / 审批通过 / 退回补正」三类的项目审批数量，
- * 用于观察审批负荷与办理质量的变化。</p>
- * <p>实际图表类型：{@link JChartType#BAR} 柱状图（分组柱，用于对比三类审批结果）。</p>
- *
- * <p>模板：{@code report/biz/17_project_approval.xml}；图表以 SVG 文本形式绑定到模板的
- * {@code ${svg}} 占位符，输出到 {@code D:\test\biz\17_project_approval.pdf}。</p>
- *
- * <p>图表尺寸说明：图表按 700pt × 380pt（宽 × 高）的横版比例设计；模板中 {@code <svg>}
- * 只声明宽度、不声明高度，因此宽度被页面自动收窄时高度会按原比例同步缩放，不会纵向拉伸变形。</p>
+ * 项目审批趋势：受理/通过/退回补正三类分组柱状对比。
  *
  * @author Martin
- * @version 1.0.0
  */
 public class JQuickBiz17ProjectApprovalTest {
 
@@ -60,7 +49,6 @@ public class JQuickBiz17ProjectApprovalTest {
         xAxis.data("1月", "2月", "3月", "4月", "5月", "6月", "7月", "8月", "9月", "10月", "11月", "12月");
         option.xAxis(xAxis);
         option.yAxis(new JValueAxis());
-        // 三类审批结果各一根柱，沿用政务系统低饱和主色
         JBar accepted = new JBar();
         accepted.name("受理").data(142, 138, 155, 163, 158, 171, 182, 176, 195, 203, 214, 226);
         JBar approved = new JBar();
@@ -77,7 +65,6 @@ public class JQuickBiz17ProjectApprovalTest {
         }
         FileOutputStream fileOutputStream = new FileOutputStream(path + "biz/17_project_approval.pdf");
         JPdfConfig config = new JPdfConfig();
-        // 开启 flex 行布局，使模板中的 display:flex 生效（图表居中）
         config.getLayoutConfig().setFlexLayout(true);
         JQuickPdfFactory factory = new JQuickPdfFactory(config);
         factory.bind("svg", svg);

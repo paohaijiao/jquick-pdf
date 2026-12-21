@@ -34,14 +34,9 @@ import static org.junit.Assert.assertTrue;
 import static org.junit.Assert.fail;
 
 /**
- * packageName com.github.paohaijiao.combol
+ * 极坐标图渲染示例。
  *
  * @author Martin
- * @version 1.0.0
- * @classname JPolarChartDataTest
- * @date 2026/11/8
- * @description Tests of the polar chart data model and of the renderer that consumes it.
- * Every SVG is written to {@code d:/test/polar}.
  */
 public class JPolarChartDataTest {
 
