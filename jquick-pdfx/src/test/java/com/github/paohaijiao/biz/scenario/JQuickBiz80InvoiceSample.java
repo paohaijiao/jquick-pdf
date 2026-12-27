@@ -95,9 +95,9 @@ public class JQuickBiz80InvoiceSample {
         config.getLayoutConfig().setFlexLayout(true);
         config.getDoc().setMargins(Arrays.asList(46, 46, 50, 46));
         // 票样水印：避免被误用
-        config.getWatermarkConfig().setEnabled(true);
-        config.getWatermarkConfig().setWatermarkText("票 样　非 报 销 凭 证");
-        config.getWatermarkConfig().setFillOpacity(0.12f);
+        //config.getWatermarkConfig().setEnabled(true);
+    //    config.getWatermarkConfig().setWatermarkText("票 样　非 报 销 凭 证");
+       // config.getWatermarkConfig().setFillOpacity(0.12f);
         config.getFooterConfig().setEnabled(true);
         config.getFooterConfig().setFontSize(8);
         config.getFooterConfig().setPageNumberFormat("第 %d 页");
